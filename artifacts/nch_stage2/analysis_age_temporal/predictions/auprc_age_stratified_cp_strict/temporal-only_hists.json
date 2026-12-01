@@ -1,0 +1,10 @@
+{
+  "model": "Temporal-only",
+  "arm": "strict_temporal_only",
+  "run_dir": "/home/suraj/Git/Age-conditioned-pediatric-EHR/results/baselines/nch/dtr_strict_temporal_only_new",
+  "ckpt": "/home/suraj/Git/Age-conditioned-pediatric-EHR/results/baselines/nch/dtr_strict_temporal_only_new/best_checkpoint.pt",
+  "theta0": -0.2539728283882141,
+  "beta": 0.0,
+  "n_windows": 28147,
+  "elapsed_s": 88.58000029996037
+}

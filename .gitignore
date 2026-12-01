@@ -2,6 +2,10 @@
 data/
 archive/
 
+
+*.csv
+*.json
+
 # ignore .tmp files
 *.tmp
 

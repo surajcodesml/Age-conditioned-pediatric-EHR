@@ -1,0 +1,57 @@
+{
+  "cohort_and_history": {
+    "n_evaluated_windows": 5000,
+    "age_mean": 5.692402564281564,
+    "age_std": 4.339040487463543,
+    "age_strata_window_counts": {
+      "<1": 698,
+      "1-5": 2407,
+      "6-11": 1346,
+      "12-17": 549
+    },
+    "mean_encounters_per_window": 60.6224,
+    "mean_codes_per_window": 151.1546,
+    "mean_positive_targets_per_window": 2.3552,
+    "lag_bucket_counts": {
+      "<30d": 65075,
+      "30-90d": 112925,
+      "90-365d": 288439,
+      ">365d": 289334
+    }
+  },
+  "temporal_gate_diagnostics": {
+    "mean_lambda": 0.8230035475468426,
+    "std_lambda": 0.5547519674198768,
+    "p05_lambda": 0.3576138377189636,
+    "p95_lambda": 2.21349139213562,
+    "mean_persistence_offset": -0.3222557289503912,
+    "std_persistence_offset": 0.8228214675262479,
+    "mean_gate_weight": 0.17454889190508371,
+    "fraction_gate_saturated_near_zero (<0.01)": 0.11888380363511451,
+    "mean_aggregate_evidence_mass": 5.19738032630994,
+    "p50_evidence_mass": 4.47825813293457
+  },
+  "gradient_attribution_and_cancellation": {
+    "n_evaluated_active_targets": 448,
+    "signed_gradient_sum": -2.328369961904374,
+    "absolute_gradient_sum": 6.549316983655337,
+    "inter_target_cancellation_ratio": 0.6444865979589749,
+    "targets_pulling_beta_positive": 215,
+    "targets_pulling_beta_negative": 232,
+    "targets_neutral": 1,
+    "cancellation_is_severe (>85%)": false
+  },
+  "independent_statistical_baselines": {
+    "n_screened_targets": 0,
+    "mean_interaction_delta_auroc": 0.0,
+    "target_interaction_results": [],
+    "natural_interaction_signal_detected": false
+  },
+  "content_bypass_age_probe": {
+    "test_age_decoding_mae_years": 3.6149353844878873,
+    "test_age_decoding_r2": -0.12998079129564477,
+    "test_age_decoding_correlation": 0.2758724551098642,
+    "encounter_representations_encode_age_implicitly": false
+  },
+  "timestamp": 1793983731.5392656
+}

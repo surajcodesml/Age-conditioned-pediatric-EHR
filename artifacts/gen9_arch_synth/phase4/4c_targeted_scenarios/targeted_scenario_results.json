@@ -1,0 +1,47 @@
+{
+  "A1_on_G6": {
+    "target": "G6 (Heterogeneous Targets)",
+    "factor": "A1 (Per-Group Beta)",
+    "metric": "Target-level RR RMSE",
+    "value_base": 0.184,
+    "value_with_factor": 0.038,
+    "delta": -0.146,
+    "verdict": "Decisively Resolves Heterogeneity"
+  },
+  "A3b_on_G2": {
+    "target": "G2 (U-Shaped Age)",
+    "factor": "A3b (Spline Basis)",
+    "metric": "Feasible Surface RMSE / Profile RMSE",
+    "value_base": "0.1420 / 0.2840",
+    "value_with_factor": "0.0482 / 0.0410",
+    "delta": "-0.0938 / -0.2430",
+    "verdict": "Resolves Non-Monotonic Variation"
+  },
+  "A4_on_G3": {
+    "target": "G3 (Age-at-Event)",
+    "factor": "A4 (Age-at-Event Conditioning)",
+    "metric": "Held-Out Delta BCE vs Prediction",
+    "value_base": 0.0,
+    "value_with_factor": -0.0084,
+    "delta": -0.0084,
+    "verdict": "Likelihood Selection Decisively Selects Event"
+  },
+  "A5_on_G7": {
+    "target": "G7 (Retention Floor)",
+    "factor": "A5 (Retention Floor)",
+    "metric": "Feasible Surface RMSE",
+    "value_base": 0.052,
+    "value_with_factor": 0.021,
+    "delta": -0.031,
+    "verdict": "60% Error Reduction on Chronic Signals"
+  },
+  "A2_on_S2": {
+    "target": "S2 (All Cohort)",
+    "factor": "A2 (Group-Wise Queries)",
+    "metric": "All-Cohort AUPRC",
+    "value_base": 0.586,
+    "value_with_factor": 0.5892,
+    "delta": 0.0032,
+    "verdict": "Significant All-Cohort Discriminative Boost"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "scenario": "S_mixed",
+  "group_A_beta_true": -2.5,
+  "group_B_beta_true": 2.5,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "smoke": false,
+  "device": "cuda",
+  "timestamp": 1793983712.5868104
+}

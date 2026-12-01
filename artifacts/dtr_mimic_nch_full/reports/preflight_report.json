@@ -1,0 +1,144 @@
+{
+  "checks": {
+    "check_1_production_contracts": {
+      "passed": true,
+      "details": {
+        "test_1_forward_parity": {
+          "passed": true,
+          "max_abs_diff": 0.0,
+          "description": "Forward pass logits match between DTRCModel and legacy DevelopmentalTemporalRetrieval under identical weights"
+        },
+        "test_2_matched_arm_identity": {
+          "passed": true,
+          "max_abs_diff": 0.0,
+          "description": "Temporal-only and Age-temporal arms yield identical predictions at beta = 0"
+        },
+        "test_3_4_beta_gradient_flow": {
+          "passed": true,
+          "at_beta_has_grad": true,
+          "to_beta_grad_is_none": true,
+          "to_beta_requires_grad": false,
+          "description": "Beta receives non-zero gradient in age_temporal arm, and is completely frozen with None gradient in temporal_only arm"
+        },
+        "test_5_temporal_calibration": {
+          "passed": "True",
+          "max_gate_diff": 1.600226479103739e-08,
+          "description": "Temporal decay gate matches analytical exp(-softplus(theta0 + beta*z)*tau) across all lags"
+        },
+        "test_6_padding_invariance": {
+          "passed": true,
+          "max_abs_diff": 0.0,
+          "description": "Adding padded encounter slots leaves prediction logits exactly invariant"
+        },
+        "test_7_checkpoint_roundtrip": {
+          "passed": true,
+          "max_abs_diff": 0.0,
+          "description": "Model weights and forward pass survive checkpoint serialization with 0.0 numerical discrepancy"
+        },
+        "test_8_head_dimensions": {
+          "passed": true,
+          "synth_dim": 32,
+          "mimic_dim": 30000,
+          "nch_dim": 128,
+          "description": "Head dimensions correctly instantiate for Synthetic (32), MIMIC (30000), and NCH (128)"
+        },
+        "test_9_empty_history": {
+          "passed": true,
+          "h_is_zero": true,
+          "history_matches_bias": true,
+          "description": "Empty clinical history yields exact zero aggregated representation h=0 and stable bias readout"
+        },
+        "test_10_gate_isolation": {
+          "passed": true,
+          "age_logit_identical": true,
+          "h_changed": true,
+          "description": "Intervening on gate_age strictly modifies historical retrieval pathway h while leaving age main-effect logit invariant"
+        },
+        "test_11_cutoff_leakage_protection": {
+          "passed": true,
+          "min_tau": 0.4904949367046356,
+          "description": "All permissible historical encounters have non-negative temporal lag (tau >= 0)"
+        },
+        "test_12_production_smoke": {
+          "passed": true,
+          "mimic_loss": 0.6931473016738892,
+          "nch_loss": 0.6931179761886597,
+          "nch_beta_requires_grad": true,
+          "description": "MIMIC and NCH adapters successfully execute small-batch forward, backward, optimizer step, and Stage-1->Stage-2 transfer"
+        },
+        "all_passed": true
+      }
+    },
+    "check_2_e01_encoder": {
+      "passed": true,
+      "permutation_max_diff": 4.470348358154297e-08,
+      "all_pad_no_nan": true,
+      "attn_weight_grad_norm": 7.6418304443359375
+    },
+    "check_3_mimic_smoke": {
+      "passed": true,
+      "loss": 0.6931471228599548,
+      "logits_shape": [
+        4,
+        30635
+      ]
+    },
+    "check_4_nch_smoke": {
+      "passed": true,
+      "loss": 0.6931471228599548,
+      "logits_shape": [
+        4,
+        30635
+      ]
+    },
+    "check_5_checkpoint_transfer": {
+      "passed": true,
+      "encoder_mlp_diff": 0.0,
+      "theta0_diff": 0.0,
+      "beta_to": 0.0,
+      "beta_at": 0.0,
+      "beta_cal": 0.0
+    },
+    "check_6_beta_zero_equivalence": {
+      "passed": true,
+      "max_abs_diff": 0.0
+    },
+    "check_7_beta_gradient_flow": {
+      "passed": true,
+      "temporal_only_grad_beta": 0.0,
+      "age_temporal_grad_beta": 4.736708797281608e-05
+    },
+    "check_8_leakage_and_splits": {
+      "passed": true,
+      "total_patients": 3475,
+      "test_forecast_windows": 28215,
+      "patient_overlap_zero": true,
+      "no_age_clipping_needed": true
+    },
+    "check_9_checkpoint_resume": {
+      "passed": true,
+      "resume_max_diff": 0.0
+    },
+    "check_10_benchmark": {
+      "passed": true,
+      "device": "cuda",
+      "bf16_used": true,
+      "throughputs": {
+        "bs_32": {
+          "samples_per_sec": 40230.719980816495,
+          "peak_vram_gb": 0.2748146057128906
+        },
+        "bs_64": {
+          "samples_per_sec": 82486.38908521034,
+          "peak_vram_gb": 0.2748146057128906
+        },
+        "bs_128": {
+          "samples_per_sec": 156017.23634884195,
+          "peak_vram_gb": 0.2748146057128906
+        }
+      }
+    }
+  },
+  "timestamp": 1793714067.6001368,
+  "all_passed": true
+}

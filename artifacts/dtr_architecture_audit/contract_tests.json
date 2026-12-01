@@ -1,0 +1,128 @@
+{
+  "encoder_permutation_invariance": {
+    "passed": true,
+    "max_diff": 2.9802322387695312e-08,
+    "description": "Permuting code order within an encounter preserves representation exactly."
+  },
+  "encoder_padding_isolation": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Adding padding codes with false mask has zero effect on encounter representation."
+  },
+  "encoder_masked_pooling_math": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "DeepSets mean pool exactly equals arithmetic mean over valid codes passed through MLP."
+  },
+  "encoder_no_age_lag_input": {
+    "passed": true,
+    "description": "Encounter encoder has no age or lag inputs or parameters."
+  },
+  "relevance_age_lag_invariance": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Content relevance scores u_m are completely invariant to age and lag."
+  },
+  "relevance_padding_zero_weight": {
+    "passed": true,
+    "u_pad": 0.0,
+    "w_pad": 0.0,
+    "description": "Padding encounters have exactly 0 content score and 0 weight."
+  },
+  "relevance_gradient_flow": {
+    "passed": true,
+    "q_grad_norm": 0.0002903220592997968,
+    "key_grad_norm": 6.48245113552548e-05,
+    "description": "Content query and key receive healthy non-zero gradients from relevance loss."
+  },
+  "decay_positivity": {
+    "passed": true,
+    "min_lambda": 0.24291880428791046,
+    "description": "Decay rate lambda is strictly positive for all pediatric ages by softplus construction."
+  },
+  "decay_beta0_age_independence": {
+    "passed": true,
+    "lambda_range": 0.0,
+    "description": "When beta=0, decay rate lambda is identical across all ages."
+  },
+  "decay_monotonic_age_trends": {
+    "passed": true,
+    "pos_beta_increasing": true,
+    "neg_beta_decreasing": true,
+    "description": "Positive beta yields strictly increasing lambda(a); negative beta yields strictly decreasing lambda(a)."
+  },
+  "decay_lag_zero_unit_gate": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "At lag tau=0, temporal gate g(a, 0) == 1.0 exactly for all ages."
+  },
+  "decay_lag_monotonicity": {
+    "passed": true,
+    "description": "Temporal retention g(a, tau) decreases strictly monotonically with lag tau."
+  },
+  "decay_analytic_derivative_check": {
+    "passed": true,
+    "err_analytic": 1.020121829023446e-09,
+    "err_finite_diff": 1.0869882754310778e-09,
+    "autograd": -0.012891050428152084,
+    "analytic": -0.012891051448273913,
+    "description": "Autograd, analytic derivatives, and numerical finite differences match precisely."
+  },
+  "aggregation_raw_additive_scaling": {
+    "passed": true,
+    "max_diff": 4.470348358154297e-08,
+    "description": "Raw additive aggregation preserves absolute evidence: 2 identical encounters double the evidence vector h."
+  },
+  "aggregation_weighted_mean_plus_mass": {
+    "passed": true,
+    "h_bar_diff": 3.8743019104003906e-07,
+    "mass_diff": 0.0,
+    "description": "Weighted-mean-plus-mass preserves composition (h_bar unchanged) while logging doubled mass."
+  },
+  "aggregation_softmax_blindness_contrast": {
+    "passed": true,
+    "description": "Confirms plain softmax attention is mathematically blind to evidence frequency (1 vs 2 events produce identical representations)."
+  },
+  "aggregation_numerical_stability": {
+    "passed": true,
+    "empty_has_nan": false,
+    "extreme_has_nan": false,
+    "description": "All-padding histories and extreme lags produce finite outputs with zero NaNs/Infs."
+  },
+  "prediction_age_head_separated": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Additive age main-effect head is structurally separated from encounter history content."
+  },
+  "gate_age_shuffle_preserves_age_head": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Intervening on gate_age leaves the additive age main-effect logit completely unchanged."
+  },
+  "beta0_gate_shuffle_invariance": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "At beta=0, gate-only shuffling produces zero change in logits (invariance contract)."
+  },
+  "temporal_only_gate_age_invariance": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Temporal-only arm is completely invariant to changing gate_age."
+  },
+  "matched_arms_beta0_exact_equivalence": {
+    "passed": true,
+    "max_diff": 0.0,
+    "description": "Matched temporal-only and age-temporal arms produce identical logits at beta=0."
+  },
+  "did_interaction_contract": {
+    "passed": true,
+    "did_at_beta0": 0.0,
+    "did_at_beta_nonzero": 0.0003465712070465088,
+    "description": "Difference-in-differences age x lag interaction is identically zero at beta=0 and strictly nonzero at beta!=0."
+  },
+  "_summary": {
+    "all_passed": true,
+    "n_tests": 22,
+    "n_passed": 23
+  }
+}

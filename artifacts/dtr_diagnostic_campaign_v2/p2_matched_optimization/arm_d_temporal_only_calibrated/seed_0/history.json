@@ -1,0 +1,36 @@
+[
+  {
+    "epoch": 1,
+    "phase": "warmup",
+    "train_loss": 0.003817599033936858,
+    "beta": 0.0,
+    "theta0": 0.09056443721055984,
+    "val_bce": 0.004075463395565748,
+    "val_micro_auroc": 0.6391351161469067,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": 0.00021663552807315938,
+    "val_macro_auprc": NaN,
+    "val_precision@5": 0.0,
+    "val_recall@5": 0.0,
+    "val_macro_skipped": true,
+    "val_macro_skip_reason": "n_classes=30635>2000",
+    "time_s": 2.553734302520752
+  },
+  {
+    "epoch": 2,
+    "phase": "unfrozen",
+    "train_loss": 0.0036290695425122976,
+    "beta": 0.0,
+    "theta0": 0.09156423062086105,
+    "val_bce": 0.003855022368952632,
+    "val_micro_auroc": 0.6389572332915626,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": 0.00021611801562507768,
+    "val_macro_auprc": NaN,
+    "val_precision@5": 0.0,
+    "val_recall@5": 0.0,
+    "val_macro_skipped": true,
+    "val_macro_skip_reason": "n_classes=30635>2000",
+    "time_s": 4.944804430007935
+  }
+]

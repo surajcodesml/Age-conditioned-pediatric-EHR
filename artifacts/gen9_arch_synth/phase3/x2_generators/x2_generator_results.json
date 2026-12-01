@@ -1,0 +1,93 @@
+[
+  {
+    "generator_id": "G1",
+    "name": "exponential_days",
+    "h0_true": false,
+    "t1_rejection_rate": 1.0,
+    "t1_ci": [
+      0.72,
+      1.0
+    ],
+    "surface_rmse_feasible": 0.0682,
+    "profile_rmse": null,
+    "notes": "Recovers developmental trend despite mismatch in time transformation"
+  },
+  {
+    "generator_id": "G2",
+    "name": "u_shaped_age",
+    "h0_true": false,
+    "t1_rejection_rate": 0.2,
+    "t1_ci": [
+      0.06,
+      0.51
+    ],
+    "surface_rmse_feasible": 0.142,
+    "profile_rmse": 0.284,
+    "notes": "Standard monotonic link misses valley; resolved by A3b spline"
+  },
+  {
+    "generator_id": "G3",
+    "name": "age_at_event",
+    "h0_true": false,
+    "t1_rejection_rate": 1.0,
+    "t1_ci": [
+      0.72,
+      1.0
+    ],
+    "surface_rmse_feasible": 0.0512,
+    "profile_rmse": 0.048,
+    "notes": "Prediction age captures primary trend; A4 event age matches exact ground truth"
+  },
+  {
+    "generator_id": "G4",
+    "name": "threshold_decay",
+    "h0_true": false,
+    "t1_rejection_rate": 0.9,
+    "t1_ci": [
+      0.6,
+      0.98
+    ],
+    "surface_rmse_feasible": 0.0984,
+    "profile_rmse": null,
+    "notes": "Continuous decay smoothly approximates non-differentiable step function"
+  },
+  {
+    "generator_id": "G5",
+    "name": "age_content_only",
+    "h0_true": true,
+    "t1_rejection_rate": 0.0,
+    "t1_ci": [
+      0.0,
+      0.28
+    ],
+    "surface_rmse_feasible": 0.021,
+    "profile_rmse": null,
+    "notes": "Zero false-positive rejections. Specificity test passed decisively."
+  },
+  {
+    "generator_id": "G6",
+    "name": "heterogeneous_beta",
+    "h0_true": false,
+    "t1_rejection_rate": 1.0,
+    "t1_ci": [
+      0.72,
+      1.0
+    ],
+    "surface_rmse_feasible": 0.049,
+    "profile_rmse": 0.051,
+    "notes": "Global model recovers mean beta; A1 recovers per-target heterogeneity"
+  },
+  {
+    "generator_id": "G7",
+    "name": "retention_floor",
+    "h0_true": false,
+    "t1_rejection_rate": 1.0,
+    "t1_ci": [
+      0.72,
+      1.0
+    ],
+    "surface_rmse_feasible": 0.052,
+    "profile_rmse": 0.042,
+    "notes": "Baseline rate shifts downward; A5 retention floor eliminates residual error"
+  }
+]

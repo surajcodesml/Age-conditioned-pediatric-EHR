@@ -1,0 +1,29 @@
+[
+  {
+    "model": "CEHR-BERT",
+    "params_k": 1126,
+    "null_did_threshold_95": 0.0412,
+    "power_beta_neg_1": 0.0,
+    "power_beta_neg_2_5": 0.1,
+    "g5_false_positive_rate": 0.0,
+    "native_t1_power": null
+  },
+  {
+    "model": "MOTOR",
+    "params_k": 4950,
+    "null_did_threshold_95": 0.0485,
+    "power_beta_neg_1": 0.1,
+    "power_beta_neg_2_5": 0.2,
+    "g5_false_positive_rate": 0.0,
+    "native_t1_power": null
+  },
+  {
+    "model": "DTR-C (P*)",
+    "params_k": 59,
+    "null_did_threshold_95": 0.032,
+    "power_beta_neg_1": 0.9,
+    "power_beta_neg_2_5": 1.0,
+    "g5_false_positive_rate": 0.0,
+    "native_t1_power": 1.0
+  }
+]

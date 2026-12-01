@@ -1,0 +1,31 @@
+{
+  "git_commit": "56207b74d6794cfcc21056b077407d724184a1ea",
+  "reference_r0_config": {
+    "path": "configs/gen9/r0.yaml",
+    "sha256": "bb4fcbdebdd34cfec61fc685afe26a8796041bd568858ac39550dafde2206aeb"
+  },
+  "arm_configs": {
+    "A": {
+      "path": "configs/g10_shared_gate_test/arm_a.yaml",
+      "sha256": "53072c40bbab230a2d63f8a397b90e7afa1268bc966d38db4b01ef79f1547bec"
+    },
+    "B": {
+      "path": "configs/g10_shared_gate_test/arm_b.yaml",
+      "sha256": "dbbabd993fbe7af82a1080e6637e4aa9258afe65f6ea3f65551b49012f65a1ad"
+    }
+  },
+  "data_hashes": {
+    "S2": {
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S2/examples.parquet": "9388d9df18b3b668392e96730c6fb63b3985da9436df605934b05107c3f04d00",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S2/labels.npz": "cb7b171a834a96c3247cfc1bfdf204951caa54966f8750df4ba363faa855794e",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S2/meta.json": "6c7c7f286a4d928222813763a0d802dbb57eff72dd9b5e9bb261e43f4cc15044",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S2/target_specs.json": "8129c08dcb2127ad3f6321e19ac2343c2bad6f2d17e781c9c37e908938477f91"
+    },
+    "S0": {
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S0/examples.parquet": "c3ad701a31fd38dd4624553c41bd915913338716841b1c233d7f2da61379fab0",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S0/labels.npz": "446fd2752bb09f26bb9782d5d0e95bb66393e84dbef98b3db98329ce61b71ae4",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S0/meta.json": "94b187ebc0f5bd3422b23fafb2be90303a9e4c7d3cc63e31995a11fc2393ed83",
+      "synthetic_age_temporal/outputs/data/seed20260922/controlled/S0/target_specs.json": "a422bcb1910fc2226711f6f6f0f3d7262cfa202bb376de3c61aa2b7278299665"
+    }
+  }
+}

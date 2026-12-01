@@ -1,0 +1,17 @@
+{
+  "experiment_id": "E01_target_conditioned_retrieval",
+  "architecture": "target_conditioned",
+  "arm": "age_temporal",
+  "scenario": "S0",
+  "seed": 3,
+  "git_commit": "46ffa333f79be8a1565e639e16cc3782318fc6b7",
+  "checkpoint": "/home/suraj/Git/Age-conditioned-pediatric-EHR/artifacts/content_bottleneck_final/E01_target_conditioned_retrieval/s0/age_temporal/seed_3/checkpoint_best.pt",
+  "timestamp": "2026-10-03T08:17:18+00:00",
+  "n_trainable": 56995,
+  "training": {
+    "staged": true,
+    "lr": 0.0003,
+    "max_epochs": 25
+  },
+  "predictions_sha256": "7730170851a73e2d5bb732dac342b4de9ddb46c6321e682438c30a02d2dffe1c"
+}

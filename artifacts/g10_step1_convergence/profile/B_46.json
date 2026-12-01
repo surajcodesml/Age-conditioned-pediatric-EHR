@@ -1,0 +1,192 @@
+{
+  "arm": "B",
+  "scenario": "S2",
+  "seed": 46,
+  "checkpoint_beta_hat": -2.161595582962036,
+  "checkpoint_theta0_hat": -0.31024613976478577,
+  "slice_curve": [
+    {
+      "beta": 0.0,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.40717949926338265,
+      "train_bce_inter": 0.40717949926338265,
+      "val_bce_arm": 0.4237742948167111,
+      "val_bce_inter": 0.4237742948167111
+    },
+    {
+      "beta": -0.25,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.3747808625707059,
+      "train_bce_inter": 0.3747808625707059,
+      "val_bce_arm": 0.3907307815946847,
+      "val_bce_inter": 0.3907307815946847
+    },
+    {
+      "beta": -0.5,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.34622513232183183,
+      "train_bce_inter": 0.34622513232183183,
+      "val_bce_arm": 0.361402240323196,
+      "val_bce_inter": 0.361402240323196
+    },
+    {
+      "beta": -1.0,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.3022417334605532,
+      "train_bce_inter": 0.3022417334605532,
+      "val_bce_arm": 0.31586745035152863,
+      "val_bce_inter": 0.31586745035152863
+    },
+    {
+      "beta": -1.5,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.27621317235700976,
+      "train_bce_inter": 0.27621317235700976,
+      "val_bce_arm": 0.28887269988551845,
+      "val_bce_inter": 0.28887269988551845
+    },
+    {
+      "beta": -2.0,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.2653401258883626,
+      "train_bce_inter": 0.2653401258883626,
+      "val_bce_arm": 0.277537548921538,
+      "val_bce_inter": 0.277537548921538
+    },
+    {
+      "beta": -2.5,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.2654648545982606,
+      "train_bce_inter": 0.2654648545982606,
+      "val_bce_arm": 0.2774723251787772,
+      "val_bce_inter": 0.2774723251787772
+    },
+    {
+      "beta": -3.0,
+      "theta0": -0.31024613976478577,
+      "train_bce_arm": 0.27266123186338603,
+      "train_bce_inter": 0.27266123186338603,
+      "val_bce_arm": 0.28453669156018396,
+      "val_bce_inter": 0.28453669156018396
+    }
+  ],
+  "profile_curve": [
+    {
+      "beta": 0.0,
+      "theta0": -1.065505526550954,
+      "train_bce_arm": 0.256125556399999,
+      "train_bce_inter": 0.256125556399999,
+      "val_bce_arm": 0.3439436730658194,
+      "val_bce_inter": 0.3439436730658194,
+      "iterations_used": 2000,
+      "func_evals": 2102,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.028543889831611192,
+      "grad_linf_norm": 0.004656813237243923
+    },
+    {
+      "beta": -0.25,
+      "theta0": -0.9847868974243712,
+      "train_bce_arm": 0.24434987907565017,
+      "train_bce_inter": 0.24434987907565017,
+      "val_bce_arm": 0.3411743863240851,
+      "val_bce_inter": 0.3411743863240851,
+      "iterations_used": 2000,
+      "func_evals": 2104,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.02231862200018598,
+      "grad_linf_norm": 0.0028734159073564524
+    },
+    {
+      "beta": -0.5,
+      "theta0": -0.8644336101954817,
+      "train_bce_arm": 0.23861937946801884,
+      "train_bce_inter": 0.23861937946801884,
+      "val_bce_arm": 0.3442620750550599,
+      "val_bce_inter": 0.3442620750550599,
+      "iterations_used": 2000,
+      "func_evals": 2109,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.024915042895706938,
+      "grad_linf_norm": 0.004086959183402621
+    },
+    {
+      "beta": -1.0,
+      "theta0": -0.6803441294801423,
+      "train_bce_arm": 0.22602626642887236,
+      "train_bce_inter": 0.22602626642887236,
+      "val_bce_arm": 0.3517036312994495,
+      "val_bce_inter": 0.3517036312994495,
+      "iterations_used": 2000,
+      "func_evals": 2112,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.06870418637050688,
+      "grad_linf_norm": 0.018849056750587272
+    },
+    {
+      "beta": -1.5,
+      "theta0": -0.4832623589244445,
+      "train_bce_arm": 0.2228011390458145,
+      "train_bce_inter": 0.2228011390458145,
+      "val_bce_arm": 0.3355061438505473,
+      "val_bce_inter": 0.3355061438505473,
+      "iterations_used": 2000,
+      "func_evals": 2107,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04038046268106554,
+      "grad_linf_norm": 0.01089608268013634
+    },
+    {
+      "beta": -2.0,
+      "theta0": -0.3456364823230064,
+      "train_bce_arm": 0.22154817074166389,
+      "train_bce_inter": 0.22154817074166389,
+      "val_bce_arm": 0.3458974343207616,
+      "val_bce_inter": 0.3458974343207616,
+      "iterations_used": 2000,
+      "func_evals": 2107,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04856881876408792,
+      "grad_linf_norm": 0.008731428097252483
+    },
+    {
+      "beta": -2.5,
+      "theta0": -0.17622899035298104,
+      "train_bce_arm": 0.2204990876888335,
+      "train_bce_inter": 0.2204990876888335,
+      "val_bce_arm": 0.34602085706354807,
+      "val_bce_inter": 0.34602085706354807,
+      "iterations_used": 2000,
+      "func_evals": 2127,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.12069242625319956,
+      "grad_linf_norm": 0.026360275209767078
+    },
+    {
+      "beta": -3.0,
+      "theta0": 0.05475480768166544,
+      "train_bce_arm": 0.22241583974123497,
+      "train_bce_inter": 0.22241583974123497,
+      "val_bce_arm": 0.35023502418558355,
+      "val_bce_inter": 0.35023502418558355,
+      "iterations_used": 2000,
+      "func_evals": 2124,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.051695552623545415,
+      "grad_linf_norm": 0.01185824451080409
+    }
+  ],
+  "free_refit": {
+    "beta": -2.545274379605827,
+    "theta0": -0.1536331059594093,
+    "train_bce_arm": 0.22158371667658938,
+    "train_bce_inter": 0.22158371667658938,
+    "val_bce_arm": 0.3430344034364791,
+    "val_bce_inter": 0.3430344034364791,
+    "iterations_used": 2000,
+    "func_evals": 2107,
+    "stopped_on": "iteration_cap",
+    "grad_l2_norm": 0.031624868149382916,
+    "grad_linf_norm": 0.005735057525726024
+  }
+}

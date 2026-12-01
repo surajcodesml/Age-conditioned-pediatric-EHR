@@ -1,0 +1,22 @@
+[
+  {
+    "epoch": 1,
+    "phase": "warmup",
+    "beta": 0.0,
+    "theta0": 0.09056443721055984,
+    "mean_grad_norm_beta": 0.0,
+    "mean_grad_norm_theta0": 4.8977253754856065e-05,
+    "train_loss": 0.003817599033936858,
+    "val_bce": 0.004075463395565748
+  },
+  {
+    "epoch": 2,
+    "phase": "unfrozen",
+    "beta": 0.0,
+    "theta0": 0.09156423062086105,
+    "mean_grad_norm_beta": 0.0,
+    "mean_grad_norm_theta0": 4.8306272219633684e-05,
+    "train_loss": 0.0036290695425122976,
+    "val_bce": 0.003855022368952632
+  }
+]

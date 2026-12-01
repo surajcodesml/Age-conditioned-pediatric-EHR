@@ -1,0 +1,23 @@
+{
+  "scenarios": [
+    [
+      "positive",
+      -2.5
+    ],
+    [
+      "null",
+      0.0
+    ],
+    [
+      "reverse",
+      2.5
+    ]
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "smoke": false,
+  "device": "cuda",
+  "timestamp": 1793983674.7934709
+}

@@ -1,0 +1,63 @@
+{
+  "bce_orig": 0.4582325220108032,
+  "delta_bce_beta0": 0.00577959418296814,
+  "mean_abs_logit_diff_beta0": 0.1924225240945816,
+  "delta_bce_gate_only_mean": 0.009375488758087159,
+  "delta_bce_gate_only_std": 0.0004703348856611257,
+  "delta_bce_age_main_only_mean": 0.008884871006011963,
+  "delta_bce_age_main_only_std": 0.00025494088002719683,
+  "delta_bce_full_both_mean": 0.018605440855026245,
+  "delta_bce_full_both_std": 0.00044831539760627887,
+  "mean_abs_logit_diff_gate_only": 0.24777760207653046,
+  "mean_abs_logit_diff_age_main_only": 0.23460622131824493,
+  "mean_abs_logit_diff_full_both": 0.350974315404892,
+  "learned_beta": -0.5828605890274048,
+  "learned_theta0": -0.21752165257930756,
+  "per_seed_runs": [
+    {
+      "shuffle_seed": 42,
+      "delta_bce_gate_only": 0.00912332534790039,
+      "delta_bce_age_main_only": 0.00874948501586914,
+      "delta_bce_full_both": 0.018109112977981567,
+      "mean_abs_logit_diff_gate_only": 0.24714608490467072,
+      "mean_abs_logit_diff_age_main_only": 0.2329530566930771,
+      "mean_abs_logit_diff_full_both": 0.34969377517700195
+    },
+    {
+      "shuffle_seed": 43,
+      "delta_bce_gate_only": 0.009286552667617798,
+      "delta_bce_age_main_only": 0.008807241916656494,
+      "delta_bce_full_both": 0.018407613039016724,
+      "mean_abs_logit_diff_gate_only": 0.2453545182943344,
+      "mean_abs_logit_diff_age_main_only": 0.23260144889354706,
+      "mean_abs_logit_diff_full_both": 0.3473503589630127
+    },
+    {
+      "shuffle_seed": 44,
+      "delta_bce_gate_only": 0.008727699518203735,
+      "delta_bce_age_main_only": 0.009185880422592163,
+      "delta_bce_full_both": 0.0182267427444458,
+      "mean_abs_logit_diff_gate_only": 0.25081193447113037,
+      "mean_abs_logit_diff_age_main_only": 0.23543433845043182,
+      "mean_abs_logit_diff_full_both": 0.3531700074672699
+    },
+    {
+      "shuffle_seed": 45,
+      "delta_bce_gate_only": 0.009618937969207764,
+      "delta_bce_age_main_only": 0.009161919355392456,
+      "delta_bce_full_both": 0.01912549138069153,
+      "mean_abs_logit_diff_gate_only": 0.24895358085632324,
+      "mean_abs_logit_diff_age_main_only": 0.23721943795681,
+      "mean_abs_logit_diff_full_both": 0.3535565137863159
+    },
+    {
+      "shuffle_seed": 46,
+      "delta_bce_gate_only": 0.010120928287506104,
+      "delta_bce_age_main_only": 0.00851982831954956,
+      "delta_bce_full_both": 0.019158244132995605,
+      "mean_abs_logit_diff_gate_only": 0.24662189185619354,
+      "mean_abs_logit_diff_age_main_only": 0.2348228245973587,
+      "mean_abs_logit_diff_full_both": 0.3511009216308594
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "run_id": "phase0_r0_nom_temporal_only_S0_d20260922_m42",
+  "git_commit": "eb6d8b29ffe7da1cadb13c2eb0b290e56e466735",
+  "config_hash": "abb3591f9df1d7f1ba7be92cb266fce858da6484206db01fb259429d2d22e3b4",
+  "data_hash": "5b6e94d36f584a986bb3ea5a3008913a2bc3c014e6eaaefaeb201ab4392e5fb8",
+  "seeds": {
+    "data_seed": 20260922,
+    "model_seed": 42
+  },
+  "device": "AMD Radeon AI PRO R9700",
+  "wall_time_sec": 32.33750653266907,
+  "optimizer_steps": 770,
+  "optimizer_groups": [
+    {
+      "group_idx": 0,
+      "name": "all",
+      "n_params": 18,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "param_names": [
+        "content_query",
+        "theta0",
+        "beta",
+        "bias",
+        "encounter_encoder.code_emb.weight",
+        "encounter_encoder.attn_net.0.weight",
+        "encounter_encoder.attn_net.0.bias",
+        "encounter_encoder.attn_net.3.weight",
+        "encounter_encoder.enc_mlp.0.weight",
+        "encounter_encoder.enc_mlp.0.bias",
+        "encounter_encoder.enc_mlp.3.weight",
+        "encounter_encoder.enc_mlp.3.bias",
+        "content_key.weight",
+        "persistence_projection.weight",
+        "history_head.0.weight",
+        "history_head.0.bias",
+        "history_head.3.weight",
+        "age_head.weight"
+      ]
+    }
+  ],
+  "status": "COMPLETED"
+}

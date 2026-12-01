@@ -1,0 +1,50 @@
+{
+  "run_id": "phase0b_p0b_Hadd_Ofast_Llog_S2_d20260922_m44",
+  "git_commit": "1df873d12f0762fda298a3e63b2e428728fe4283",
+  "config_hash": "95b8116aaa57435bca84c6391a1822057a4eeccc926d0450de8bcd600adafc80",
+  "data_hash": "5a3952bf7a3726c3ffa451ceea234aea670be1f8941eddd646b38257b6425ac7",
+  "seeds": {
+    "data_seed": 20260922,
+    "model_seed": 44
+  },
+  "device": "AMD Radeon AI PRO R9700",
+  "wall_time_sec": 1082.5891222953796,
+  "optimizer_steps": 23100,
+  "optimizer_groups": [
+    {
+      "group_idx": 0,
+      "name": "base",
+      "n_params": 13,
+      "lr": 0.0003,
+      "weight_decay": 0.01,
+      "param_names": [
+        "content_query",
+        "bias",
+        "encounter_encoder.code_emb.weight",
+        "encounter_encoder.attn_net.0.weight",
+        "encounter_encoder.attn_net.0.bias",
+        "encounter_encoder.attn_net.3.weight",
+        "encounter_encoder.enc_mlp.0.weight",
+        "encounter_encoder.enc_mlp.0.bias",
+        "encounter_encoder.enc_mlp.3.weight",
+        "encounter_encoder.enc_mlp.3.bias",
+        "content_key.weight",
+        "history_head.weight",
+        "age_head.weight"
+      ]
+    },
+    {
+      "group_idx": 1,
+      "name": "temporal_e1r",
+      "n_params": 3,
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "param_names": [
+        "theta0",
+        "beta",
+        "persistence_projection.weight"
+      ]
+    }
+  ],
+  "status": "COMPLETED"
+}

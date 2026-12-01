@@ -1,0 +1,131 @@
+{
+  "manifest": {
+    "total_split_patients": 3475,
+    "total_shard_patients": 3420,
+    "n_patients_lt2_encounters": 52,
+    "n_patients_zero_pre_diag": 3,
+    "splits_report_n_ids": {
+      "train": 2433,
+      "val": 522,
+      "test": 520
+    },
+    "shard_stats": {
+      "train": {
+        "n_patients_split": 2433,
+        "n_patients_shard": 2397,
+        "n_valid_windows": 137405,
+        "n_upper_windows": 137714
+      },
+      "val": {
+        "n_patients_split": 522,
+        "n_patients_shard": 512,
+        "n_valid_windows": 33256,
+        "n_upper_windows": 33321
+      },
+      "test": {
+        "n_patients_split": 520,
+        "n_patients_shard": 511,
+        "n_valid_windows": 28147,
+        "n_upper_windows": 28215
+      }
+    },
+    "test_active_targets": 1172
+  },
+  "ccs_drop_stats": {
+    "total_preindex_diag_events_shard_patients": 1063639,
+    "ccs_mapped_events": 1059298,
+    "ccs_dropped_events": 4341,
+    "ccs_dropped_fraction": 0.004081271935308878,
+    "icd9_events": 437666,
+    "icd10_events": 627829,
+    "shard_alignment_mismatches": 0
+  },
+  "table_checks": {
+    "n_windows_by_split": {
+      "train": 137405,
+      "val": 33256,
+      "test": 28147
+    },
+    "n_rows_total": 1908898,
+    "min_days_since_last": 0.0,
+    "min_days_to_target_visit": 0.0006944444439795916,
+    "min_prior_count": 1,
+    "age_min": 0.0,
+    "age_max": 17.976728268309376,
+    "target_leakage_violations": 0,
+    "all_checks_passed": true
+  },
+  "outcome": {
+    "outcome": "Outcome A (interaction present)",
+    "n_clear": 6,
+    "mixed_signs": true,
+    "het_wald_p": 1.4719837001735398e-15,
+    "shared_gamma": 0.043561203991615664,
+    "summary_paragraph": "**Outcome A (interaction present).** 6 of 20 selected CCS diagnosis families satisfy every criterion of the decision rule. Sign pattern among clear families: **mixed signs** (5 positive $\\gamma$ [slower decay in older children, $\\beta_{\\mathrm{DTR}} < 0$] vs. 1 negative $\\gamma$ [faster decay in older children, $\\beta_{\\mathrm{DTR}} > 0$]). The pooled heterogeneous Wald test strongly rejects equal $\\gamma_k$ across families ($\\chi^2 = 113.97$, $\\text{df} = 19$, $p = 1.472e-15$), while the pooled shared $\\gamma$ is attenuated toward zero ($\\hat{\\gamma}_{\\text{shared}} = +0.0436$, 95% CI $[+0.0149, +0.0722]$, $p = 0.002871$). Together, mixed signs, a rejected heterogeneity Wald test, and a small/attenuated shared \u03b3 indicate **partial cancellation across diagnosis families**. Next step: DTR with a separate beta per family group."
+  },
+  "n_rows": 1645124,
+  "n_patients": 2879,
+  "n_families": 20,
+  "shared_model": {
+    "gamma": 0.043561203991615664,
+    "cluster_se": 0.014612083819611278,
+    "cluster_ci_low": 0.014922045966097093,
+    "cluster_ci_high": 0.07220036201713423,
+    "cluster_p": 0.0028714304718111196,
+    "bootstrap_reps": 1000,
+    "bootstrap_mean": 0.04436216555813337,
+    "bootstrap_ci_low": 0.015298215515257188,
+    "bootstrap_ci_high": 0.07164388864938757,
+    "converged": true
+  },
+  "heterogeneous_model": {
+    "wald_equal_gamma_chi2": 113.96910299760532,
+    "wald_equal_gamma_df": 19,
+    "wald_equal_gamma_p": 1.4719837001735398e-15,
+    "converged": true,
+    "per_family_gamma": {
+      "58": 0.10470398665204123,
+      "217": 0.15808155689299572,
+      "654": 0.020979846239684012,
+      "254": -0.1326845293444652,
+      "95": -0.06359520825586161,
+      "259": 0.02692012928682204,
+      "155": 0.07642054139011331,
+      "133": 0.013061995469662298,
+      "82": 0.1326282842805954,
+      "83": 0.1316702624717206,
+      "134": 0.05042118477885011,
+      "128": 0.1504986872185332,
+      "94": -0.07788902762324058,
+      "652": 0.1861401100651602,
+      "126": -0.04675104131249248,
+      "655": 0.19551674608331446,
+      "257": -0.10456985559150939,
+      "211": 0.09922682349529474,
+      "213": 0.13484114975776354,
+      "255": 0.0784855967356483
+    },
+    "per_family_cluster_se": {
+      "58": 0.036800778805336325,
+      "217": 0.03926508392505806,
+      "654": 0.04708030115114521,
+      "254": 0.08810178739134962,
+      "95": 0.03976618780286744,
+      "259": 0.021893250213596997,
+      "155": 0.026694317056156484,
+      "133": 0.028016606393532966,
+      "82": 0.09748637860915382,
+      "83": 0.05701375898425931,
+      "134": 0.03728896652634963,
+      "128": 0.04515304923139507,
+      "94": 0.04290109512215601,
+      "652": 0.05386491119417094,
+      "126": 0.026766088524556173,
+      "655": 0.0880524941175591,
+      "257": 0.029812211899127992,
+      "211": 0.057552916451862654,
+      "213": 0.05573616630647963,
+      "255": 0.04515957204086
+    }
+  }
+}

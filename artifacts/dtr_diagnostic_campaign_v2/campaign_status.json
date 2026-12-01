@@ -1,0 +1,51 @@
+{
+  "campaign_name": "DTR_Diagnostic_Campaign_v2",
+  "created_at": 1793975844.4621758,
+  "last_updated": 1793983732.360739,
+  "active_phase": null,
+  "overall_status": "COMPLETED",
+  "phases": {
+    "P0_audit": {
+      "status": "COMPLETED",
+      "start_time": 1793975844.462565,
+      "end_time": 1793975853.3285348,
+      "duration_s": 8.865969896316528,
+      "error": null
+    },
+    "P1_implanted": {
+      "status": "COMPLETED",
+      "start_time": 1793975859.7317786,
+      "end_time": 1793983675.6654017,
+      "duration_s": 7815.933623075485,
+      "error": null
+    },
+    "P2_factorial": {
+      "status": "COMPLETED",
+      "start_time": 1793983675.6872592,
+      "end_time": 1793983683.52475,
+      "duration_s": 7.837490797042847,
+      "error": null
+    },
+    "P3_mixed_sign": {
+      "status": "COMPLETED",
+      "start_time": 1793983683.543838,
+      "end_time": 1793983713.4357572,
+      "duration_s": 29.891919136047363,
+      "error": null
+    },
+    "P4_signal_analysis": {
+      "status": "COMPLETED",
+      "start_time": 1793983713.4639087,
+      "end_time": 1793983732.3218539,
+      "duration_s": 18.857945203781128,
+      "error": null
+    },
+    "FINAL_ANALYSIS": {
+      "status": "COMPLETED",
+      "start_time": 1793983732.3430579,
+      "end_time": 1793983732.3607395,
+      "duration_s": 0.017681598663330078,
+      "error": null
+    }
+  }
+}

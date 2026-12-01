@@ -1,0 +1,156 @@
+{
+  "stage": "stage1_mimic",
+  "seed": 0,
+  "arm": "temporal_only",
+  "architecture": "DTR-C + Attention Pooling (E01)",
+  "beta_fixed_zero": true,
+  "batch_size": 32,
+  "lr": 0.0003,
+  "amp": "bf16",
+  "smoke": false,
+  "git_commit": "46ffa333f79be8a1565e639e16cc3782318fc6b7",
+  "train": {
+    "best_val_bce": 0.00988550288824695,
+    "best_epoch": 10,
+    "last_epoch": 10,
+    "epochs_trained": 10,
+    "max_epochs": 10,
+    "min_epochs": 5,
+    "patience": 3,
+    "val_max_batches": 50,
+    "stopped_early": false,
+    "amp": "bf16",
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.015777525206108343,
+        "val_bce": 0.011245562713259445,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 119.57771444320679
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.011926338707881845,
+        "val_bce": 0.01096548535132342,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 238.8673117160797
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.011741235597852633,
+        "val_bce": 0.010782738154059389,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 358.41043305397034
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.01147031454191731,
+        "val_bce": 0.010408436815832457,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 476.69841837882996
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.011139132490945051,
+        "val_bce": 0.010161635398709096,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 595.0175004005432
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.01096615460904768,
+        "val_bce": 0.010067992277473809,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 714.0780172348022
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.010841712125475545,
+        "val_bce": 0.010034843632850753,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 832.8334457874298
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.010765228034289186,
+        "val_bce": 0.009979996402442251,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 951.7646493911743
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.010714321545922098,
+        "val_bce": 0.0099420940635137,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 1070.4766790866852
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.010665831699538355,
+        "val_bce": 0.00988550288824695,
+        "val_micro_auroc": NaN,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": NaN,
+        "val_macro_auprc": NaN,
+        "time_s": 1189.3870198726654
+      }
+    ],
+    "total_time_s": 1190.0642042160034,
+    "checkpoints": {
+      "best": "/home/suraj/Git/Age-conditioned-pediatric-EHR/artifacts/dtr_mimic_nch_full/stage1_mimic/seed_0/best_checkpoint.pt",
+      "last": "/home/suraj/Git/Age-conditioned-pediatric-EHR/artifacts/dtr_mimic_nch_full/stage1_mimic/seed_0/last_checkpoint.pt",
+      "canonical": "/home/suraj/Git/Age-conditioned-pediatric-EHR/artifacts/dtr_mimic_nch_full/stage1_mimic/seed_0/checkpoint.pt"
+    }
+  },
+  "test_metrics": {
+    "bce": 0.010508795268833637,
+    "micro_auroc": 0.9863926150901453,
+    "macro_auroc": NaN,
+    "micro_auprc": 0.4384283341154448,
+    "macro_auprc": NaN,
+    "precision@5": 0.7830000519752502,
+    "recall@5": 0.06317239999771118,
+    "micro_subsampled_to": 5000000,
+    "macro_skipped": true,
+    "macro_skip_reason": "n_classes=30635>2000"
+  },
+  "model_card": {
+    "model": "dtr_c_temporal_only",
+    "arm": "temporal_only",
+    "architecture": "DTR-C (attention_pooling, MIMIC Stage-1 Pretraining)",
+    "encoder_type": "attention_pooling",
+    "d_model": 64,
+    "n_codes": 30635,
+    "n_targets": 30635,
+    "beta": 0.0,
+    "theta0": 0.08056648075580597,
+    "beta_trainable": false
+  }
+}

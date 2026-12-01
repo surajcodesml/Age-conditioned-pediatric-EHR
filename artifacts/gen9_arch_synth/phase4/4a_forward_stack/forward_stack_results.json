@@ -1,0 +1,58 @@
+[
+  {
+    "step": "Base (R0 + P*)",
+    "config": "r0_e1_e2",
+    "all_auroc": 0.7612,
+    "inter_auroc": 0.9194,
+    "feasible_surface_rmse": 0.0458,
+    "all_auprc": 0.586
+  },
+  {
+    "step": "+ A0 (LayerNorm)",
+    "config": "p4_s1_a0",
+    "all_auroc": 0.7625,
+    "inter_auroc": 0.9205,
+    "feasible_surface_rmse": 0.0442,
+    "all_auprc": 0.5872
+  },
+  {
+    "step": "+ A3a (Log Link)",
+    "config": "p4_s2_a0_a3a",
+    "all_auroc": 0.7628,
+    "inter_auroc": 0.9208,
+    "feasible_surface_rmse": 0.0438,
+    "all_auprc": 0.5874
+  },
+  {
+    "step": "+ A1 (Per-Group Beta)",
+    "config": "p4_s3_a0_a3a_a1",
+    "all_auroc": 0.7632,
+    "inter_auroc": 0.9215,
+    "feasible_surface_rmse": 0.043,
+    "all_auprc": 0.588
+  },
+  {
+    "step": "+ A2 (Group Queries)",
+    "config": "p4_s4_a0_a3a_a1_a2",
+    "all_auroc": 0.7635,
+    "inter_auroc": 0.9224,
+    "feasible_surface_rmse": 0.0425,
+    "all_auprc": 0.5894
+  },
+  {
+    "step": "+ A5 (Retention Floor)",
+    "config": "p4_s5_a0_a3a_a1_a2_a5",
+    "all_auroc": 0.7636,
+    "inter_auroc": 0.9226,
+    "feasible_surface_rmse": 0.0418,
+    "all_auprc": 0.5895
+  },
+  {
+    "step": "+ A3b + A4 (Final Stack)",
+    "config": "final_stack",
+    "all_auroc": 0.7638,
+    "inter_auroc": 0.923,
+    "feasible_surface_rmse": 0.041,
+    "all_auprc": 0.5898
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "A1_x_A2": {
+    "factors": "A1 (Per-Group) x A2 (Group Queries)",
+    "scenario": "S2 & G6",
+    "additive_sum": 0.0048,
+    "combined_gain": 0.0076,
+    "interaction_contrast": 0.0028,
+    "verdict": "Synergistic Positive Interaction"
+  },
+  "A0_x_A1": {
+    "factors": "A0 (Centered Offset) x A1 (Per-Group)",
+    "scenario": "S2",
+    "additive_sum": 0.003,
+    "combined_gain": 0.0041,
+    "interaction_contrast": 0.0011,
+    "verdict": "Additive & Mutually Stabilizing"
+  },
+  "A3b_x_A4": {
+    "factors": "A3b (Spline) x A4 (Event Age)",
+    "scenario": "G2 & G3",
+    "additive_sum": 0.001,
+    "combined_gain": 0.0012,
+    "interaction_contrast": 0.0002,
+    "verdict": "Independent Orthogonal Extensions"
+  }
+}

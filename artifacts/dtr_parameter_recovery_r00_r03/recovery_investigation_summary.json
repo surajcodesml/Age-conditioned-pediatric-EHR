@@ -1,0 +1,87 @@
+{
+  "scenario": "S2",
+  "beta_true": -2.5,
+  "theta0_true": 0.0,
+  "r01_identifiability": {
+    "profile_min_beta_train": -2.4,
+    "profile_min_beta_test": -2.4,
+    "profile_curvature_train": 0.0412823564966857,
+    "profile_curvature_test": 0.03917443773324279,
+    "oracle_known_weights_beta": -1.340590000152588,
+    "oracle_staged_scratch_beta": 0.7031136155128479,
+    "oracle_test_bce": 0.29838991165161133,
+    "oracle_test_auroc": 0.9163856047318656,
+    "verdict": "Beta is strictly identifiable in generated data (profile min = -2.40, oracle known weights recovered beta = -1.3406)"
+  },
+  "r02_misspecification": {
+    "runs": [
+      {
+        "config": "R02_baseline_dtr_c",
+        "learned_beta": -1.1371080875396729,
+        "learned_theta0": -0.8021328449249268,
+        "inter_bce": 0.30328887701034546,
+        "surface_rmse": 0.14734017795373922
+      },
+      {
+        "config": "R02_no_persistence_offset",
+        "learned_beta": -0.8822242617607117,
+        "learned_theta0": -0.5494713187217712,
+        "inter_bce": 0.30109554529190063,
+        "surface_rmse": 0.1484151425308532
+      },
+      {
+        "config": "R02_uniform_relevance",
+        "learned_beta": 0.0,
+        "learned_theta0": -0.734679639339447,
+        "inter_bce": 0.3280797302722931,
+        "surface_rmse": 0.2634078855394195
+      },
+      {
+        "config": "R02_no_age_main_head",
+        "learned_beta": 0.0,
+        "learned_theta0": 0.0,
+        "inter_bce": 0.35358306765556335,
+        "surface_rmse": 0.267962442605981
+      },
+      {
+        "config": "R02_attention_pooling_e01",
+        "learned_beta": -1.0593081712722778,
+        "learned_theta0": -0.6874017715454102,
+        "inter_bce": 0.3001098036766052,
+        "surface_rmse": 0.1394753640705081
+      }
+    ]
+  },
+  "r03_optimization": {
+    "runs": [
+      {
+        "config": "R03_init_at_true_beta",
+        "init_beta": -2.5,
+        "learned_beta": -1.354191780090332,
+        "inter_bce": 0.2975877821445465,
+        "surface_rmse": 0.1334908190099718
+      },
+      {
+        "config": "R03_init_at_true_beta_low_lr",
+        "init_beta": -2.5,
+        "learned_beta": -1.942154049873352,
+        "inter_bce": 0.2914537489414215,
+        "surface_rmse": 0.04549346621700244
+      },
+      {
+        "config": "R03_high_temporal_lr",
+        "init_beta": 0.0,
+        "learned_beta": -1.092424988746643,
+        "inter_bce": 0.3013383448123932,
+        "surface_rmse": 0.3006260112631574
+      },
+      {
+        "config": "R03_extended_epochs_30",
+        "init_beta": 0.0,
+        "learned_beta": -1.1333887577056885,
+        "inter_bce": 0.29240602254867554,
+        "surface_rmse": 0.21263934276995222
+      }
+    ]
+  }
+}

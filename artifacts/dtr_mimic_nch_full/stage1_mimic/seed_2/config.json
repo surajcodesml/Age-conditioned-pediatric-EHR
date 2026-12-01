@@ -1,0 +1,12 @@
+{
+  "model": "dtr_c_temporal_only",
+  "arm": "temporal_only",
+  "architecture": "DTR-C (attention_pooling, MIMIC Stage-1 Pretraining)",
+  "encoder_type": "attention_pooling",
+  "d_model": 64,
+  "n_codes": 30635,
+  "n_targets": 30635,
+  "beta": 0.0,
+  "theta0": 0.002253019716590643,
+  "beta_trainable": false
+}

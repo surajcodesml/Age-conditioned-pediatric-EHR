@@ -1,0 +1,3 @@
+runtime_seconds: 47.94
+epochs_trained: 10
+final_beta: -0.2016

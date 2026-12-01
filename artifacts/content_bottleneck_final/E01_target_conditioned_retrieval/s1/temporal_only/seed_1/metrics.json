@@ -1,0 +1,36 @@
+{
+  "bce": 0.4797289742037349,
+  "auroc": 0.7421182029340646,
+  "auprc": 0.540561108807606,
+  "delta_bce_beta0": 0.0,
+  "delta_bce_full_age_shuffle": 0.006197854548599002,
+  "delta_bce_gate_age_shuffle": 0.0,
+  "patient_bootstrap": {
+    "bce": {
+      "mean": 0.4797961398391972,
+      "std": 0.00293176775053589,
+      "ci95_lo": 0.47444600951981136,
+      "ci95_hi": 0.4862136612501518
+    },
+    "delta_bce_beta0": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0
+    },
+    "delta_bce_full_age_shuffle": {
+      "mean": 0.00626831343281013,
+      "std": 0.0006300274716482441,
+      "ci95_lo": 0.005064204043117536,
+      "ci95_hi": 0.007494450234735311
+    },
+    "delta_bce_gate_age_shuffle": {
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0
+    }
+  },
+  "n_rows": 1031,
+  "n_targets": 32
+}

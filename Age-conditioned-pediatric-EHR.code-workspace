@@ -13,5 +13,7 @@
 			"path": "../MIMIC-IV-Data-Pipeline"
 		}
 	],
-	"settings": {}
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
 }

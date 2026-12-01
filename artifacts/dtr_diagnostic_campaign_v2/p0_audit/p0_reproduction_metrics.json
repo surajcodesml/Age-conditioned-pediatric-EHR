@@ -1,0 +1,134 @@
+{
+  "contract_tests": {
+    "test_1_forward_parity": {
+      "passed": true,
+      "max_abs_diff": 0.0,
+      "description": "Forward pass logits match between DTRCModel and legacy DevelopmentalTemporalRetrieval under identical weights"
+    },
+    "test_2_matched_arm_identity": {
+      "passed": true,
+      "max_abs_diff": 0.0,
+      "description": "Temporal-only and Age-temporal arms yield identical predictions at beta = 0"
+    },
+    "test_3_4_beta_gradient_flow": {
+      "passed": true,
+      "at_beta_has_grad": true,
+      "to_beta_grad_is_none": true,
+      "to_beta_requires_grad": false,
+      "description": "Beta receives non-zero gradient in age_temporal arm, and is completely frozen with None gradient in temporal_only arm"
+    },
+    "test_5_temporal_calibration": {
+      "passed": "True",
+      "max_gate_diff": 1.600226479103739e-08,
+      "description": "Temporal decay gate matches analytical exp(-softplus(theta0 + beta*z)*tau) across all lags"
+    },
+    "test_6_padding_invariance": {
+      "passed": true,
+      "max_abs_diff": 0.0,
+      "description": "Adding padded encounter slots leaves prediction logits exactly invariant"
+    },
+    "test_7_checkpoint_roundtrip": {
+      "passed": true,
+      "max_abs_diff": 0.0,
+      "description": "Model weights and forward pass survive checkpoint serialization with 0.0 numerical discrepancy"
+    },
+    "test_8_head_dimensions": {
+      "passed": true,
+      "synth_dim": 32,
+      "mimic_dim": 30000,
+      "nch_dim": 128,
+      "description": "Head dimensions correctly instantiate for Synthetic (32), MIMIC (30000), and NCH (128)"
+    },
+    "test_9_empty_history": {
+      "passed": true,
+      "h_is_zero": true,
+      "history_matches_bias": true,
+      "description": "Empty clinical history yields exact zero aggregated representation h=0 and stable bias readout"
+    },
+    "test_10_gate_isolation": {
+      "passed": true,
+      "age_logit_identical": true,
+      "h_changed": true,
+      "description": "Intervening on gate_age strictly modifies historical retrieval pathway h while leaving age main-effect logit invariant"
+    },
+    "test_11_cutoff_leakage_protection": {
+      "passed": true,
+      "min_tau": 0.4904949367046356,
+      "description": "All permissible historical encounters have non-negative temporal lag (tau >= 0)"
+    },
+    "test_12_production_smoke": {
+      "passed": true,
+      "mimic_loss": 0.6931473016738892,
+      "nch_loss": 0.6931179761886597,
+      "nch_beta_requires_grad": true,
+      "description": "MIMIC and NCH adapters successfully execute small-batch forward, backward, optimizer step, and Stage-1->Stage-2 transfer"
+    },
+    "all_passed": true
+  },
+  "encoder_invariance_tests": {
+    "passed": true,
+    "permutation_error_max": 8.940696716308594e-08,
+    "padding_error_max": 0.0,
+    "has_nan_on_empty": false
+  },
+  "mathematical_audit": {
+    "z_normalization_exact": true,
+    "persistence_bias_is_none": true,
+    "identifiability_invariant_satisfied": true,
+    "aggregation_mode": "raw_additive",
+    "has_mass_normalization_dilution": false,
+    "decoupled_age_main_effect": true,
+    "equations_verified": true
+  },
+  "cohort_and_bce_audit": {
+    "n_targets": 30635,
+    "target_sparsity": 0.00014689081116370164,
+    "analytic_bce_elementwise": 0.0014433120322251247,
+    "empirical_sparse_bce_elementwise": 0.001587321748957038,
+    "bce_is_mathematically_expected": true,
+    "n_forecast_windows_upper_bound": 28215,
+    "window_difference_explanation": "28,215 is the upper-bound capacity allocated in the test shard index. 28,147 reflects the exactly filtered test forecast windows with >= 1 pre-cutoff encounter and valid target encounter (68 boundary windows with single visits or empty history excluded).",
+    "age_strata_meaning": "Reported age-group strata (<1, 1-5, 6-11, 12-17) count FORECAST WINDOWS, not distinct patients. A single longitudinal pediatric patient contributes multiple forecast windows across their care trajectory."
+  },
+  "baseline_reproduction": {
+    "synthetic_s2_calibrated": {
+      "learned_beta": -1.942154049873352,
+      "learned_theta0": -0.10938466340303421,
+      "surface_rmse": 0.04549346621700244,
+      "inter_micro_auroc": 0.9193682761018779,
+      "inter_bce": 0.2914537489414215,
+      "delta_bce_gate_shuffle": 0.2657497823238373
+    },
+    "synthetic_s2_verification_checks": {
+      "beta_match": true,
+      "surface_rmse_match": true,
+      "gate_shuffle_match": true,
+      "auroc_match": true
+    },
+    "nch_calibrated": {
+      "micro_auroc_mean": 0.9880941576230837,
+      "micro_auroc_std": 0.0005380820626282727,
+      "macro_auroc_mean": 0.8172215280582912,
+      "macro_auroc_std": 0.002365261945622504,
+      "micro_auprc_mean": 0.15303938499586514,
+      "micro_auprc_std": 0.0035707740483234213,
+      "macro_auprc_mean": 0.03804399656039812,
+      "macro_auprc_std": 0.0006335377377298938,
+      "bce_mean": 0.00045062452852725115,
+      "bce_std": 2.0325862074034565e-06,
+      "beta_mean": 0.022078345374514658,
+      "beta_std": 0.019648992957342334,
+      "delta_bce_shuffle_mean": 1.865665267063715e-08
+    },
+    "nch_verification_checks": {
+      "micro_auroc_match": true,
+      "micro_auprc_match": true,
+      "bce_match": true,
+      "beta_match": true,
+      "delta_bce_shuffle_magnitude_match": true
+    },
+    "all_baselines_reproduced": true
+  },
+  "overall_p0_status": "PASSED",
+  "timestamp": 1793975852.587182
+}

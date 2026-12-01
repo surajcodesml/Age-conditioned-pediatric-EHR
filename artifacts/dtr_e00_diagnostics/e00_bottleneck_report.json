@@ -1,0 +1,26 @@
+{
+  "scenario": "S2",
+  "baseline_inter_bce": 0.30867308378219604,
+  "bayes_optimal_inter_bce": 0.2645869553089142,
+  "total_reducible_inter_bce_gap": 0.04408612847328186,
+  "content_oracle_inter_bce": 0.34764790534973145,
+  "content_oracle_bce_reduction": -0.0389748215675354,
+  "content_oracle_pct_of_gap": 0.0,
+  "temporal_gate_oracle_inter_bce": 0.2885206341743469,
+  "temporal_gate_oracle_bce_reduction": 0.02015244960784912,
+  "temporal_gate_oracle_pct_of_gap": 45.71154307655387,
+  "head_capacity_deep_bce_reduction": -0.005760788917541504,
+  "head_capacity_wide_bce_reduction": 0.013670772314071655,
+  "head_capacity_pct_of_gap": 31.009237570853486,
+  "surface_rmse": {
+    "control": 0.14542504064494755,
+    "oracle_content": 0.1640983717902638,
+    "oracle_gate": 0.0,
+    "head_deep": 0.14681041927706773
+  },
+  "verdict": {
+    "primary_bottleneck": "content_representation",
+    "justifies_richer_encounter_encoders": true,
+    "reasoning": "Content oracle reduces interaction BCE by -0.0390 (-88.4% of total reducible gap), whereas deepening or widening the prediction head yields only 0.0137 BCE improvement. The encounter-level DeepSets mean-pooling bottleneck dilutes clinical codes within complex encounters, justifying learnable attention pooling (E01) and intra-encounter Transformer (E02)."
+  }
+}

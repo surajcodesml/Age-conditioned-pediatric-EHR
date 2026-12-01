@@ -1,0 +1,401 @@
+family_id,label,age_band,lag_band,n,positives,recurrence_rate,masked_n_lt_30
+58,Other nutritional; endocrine; and metabolic disorders,<1,0-30,7016,2399,0.3419327251995439,False
+58,Other nutritional; endocrine; and metabolic disorders,<1,31-90,2146,293,0.13653308480894688,False
+58,Other nutritional; endocrine; and metabolic disorders,<1,91-180,1396,100,0.07163323782234957,False
+58,Other nutritional; endocrine; and metabolic disorders,<1,181-365,931,57,0.061224489795918366,False
+58,Other nutritional; endocrine; and metabolic disorders,<1,>365,0,0,,True
+58,Other nutritional; endocrine; and metabolic disorders,1-5,0-30,32488,13269,0.40842772716079784,False
+58,Other nutritional; endocrine; and metabolic disorders,1-5,31-90,7916,1043,0.13175846387064175,False
+58,Other nutritional; endocrine; and metabolic disorders,1-5,91-180,5545,489,0.08818755635707845,False
+58,Other nutritional; endocrine; and metabolic disorders,1-5,181-365,5900,369,0.06254237288135593,False
+58,Other nutritional; endocrine; and metabolic disorders,1-5,>365,8152,302,0.03704612365063788,False
+58,Other nutritional; endocrine; and metabolic disorders,6-11,0-30,15117,5356,0.3543031024674208,False
+58,Other nutritional; endocrine; and metabolic disorders,6-11,31-90,5437,717,0.13187419532830605,False
+58,Other nutritional; endocrine; and metabolic disorders,6-11,91-180,4227,452,0.10693162999763425,False
+58,Other nutritional; endocrine; and metabolic disorders,6-11,181-365,4536,332,0.07319223985890652,False
+58,Other nutritional; endocrine; and metabolic disorders,6-11,>365,9091,446,0.04905950940490595,False
+58,Other nutritional; endocrine; and metabolic disorders,12-17,0-30,6203,2092,0.3372561663711108,False
+58,Other nutritional; endocrine; and metabolic disorders,12-17,31-90,2115,327,0.15460992907801419,False
+58,Other nutritional; endocrine; and metabolic disorders,12-17,91-180,1476,162,0.10975609756097561,False
+58,Other nutritional; endocrine; and metabolic disorders,12-17,181-365,1749,127,0.07261292166952545,False
+58,Other nutritional; endocrine; and metabolic disorders,12-17,>365,3929,205,0.05217612624077373,False
+217,Other congenital anomalies,<1,0-30,8042,4161,0.5174086048246704,False
+217,Other congenital anomalies,<1,31-90,1354,316,0.23338257016248154,False
+217,Other congenital anomalies,<1,91-180,680,65,0.09558823529411764,False
+217,Other congenital anomalies,<1,181-365,512,24,0.046875,False
+217,Other congenital anomalies,<1,>365,0,0,,True
+217,Other congenital anomalies,1-5,0-30,23312,12088,0.5185312285518188,False
+217,Other congenital anomalies,1-5,31-90,5529,881,0.15934165310182674,False
+217,Other congenital anomalies,1-5,91-180,3755,387,0.10306258322237018,False
+217,Other congenital anomalies,1-5,181-365,4171,164,0.03931910812754735,False
+217,Other congenital anomalies,1-5,>365,7924,115,0.014512872286723877,False
+217,Other congenital anomalies,6-11,0-30,10059,5110,0.5080027835768963,False
+217,Other congenital anomalies,6-11,31-90,2424,445,0.18358085808580857,False
+217,Other congenital anomalies,6-11,91-180,1876,213,0.11353944562899787,False
+217,Other congenital anomalies,6-11,181-365,1972,122,0.061866125760649086,False
+217,Other congenital anomalies,6-11,>365,8142,104,0.012773274379759274,False
+217,Other congenital anomalies,12-17,0-30,2582,1131,0.4380325329202169,False
+217,Other congenital anomalies,12-17,31-90,742,148,0.19946091644204852,False
+217,Other congenital anomalies,12-17,91-180,459,73,0.15904139433551198,False
+217,Other congenital anomalies,12-17,181-365,564,40,0.07092198581560284,False
+217,Other congenital anomalies,12-17,>365,2876,43,0.014951321279554937,False
+654,Developmental disorders,<1,0-30,1713,376,0.21949795680093404,False
+654,Developmental disorders,<1,31-90,610,56,0.09180327868852459,False
+654,Developmental disorders,<1,91-180,195,12,0.06153846153846154,False
+654,Developmental disorders,<1,181-365,61,3,0.04918032786885246,False
+654,Developmental disorders,<1,>365,0,0,,True
+654,Developmental disorders,1-5,0-30,31633,13079,0.41346062656086996,False
+654,Developmental disorders,1-5,31-90,6550,696,0.10625954198473282,False
+654,Developmental disorders,1-5,91-180,4901,388,0.07916751683329933,False
+654,Developmental disorders,1-5,181-365,4191,240,0.0572655690765927,False
+654,Developmental disorders,1-5,>365,4863,147,0.030228254164096236,False
+654,Developmental disorders,6-11,0-30,12976,5473,0.4217786683107275,False
+654,Developmental disorders,6-11,31-90,3162,404,0.12776723592662872,False
+654,Developmental disorders,6-11,91-180,2576,167,0.06482919254658386,False
+654,Developmental disorders,6-11,181-365,3212,137,0.042652552926525526,False
+654,Developmental disorders,6-11,>365,8192,194,0.023681640625,False
+654,Developmental disorders,12-17,0-30,2265,768,0.3390728476821192,False
+654,Developmental disorders,12-17,31-90,865,105,0.12138728323699421,False
+654,Developmental disorders,12-17,91-180,661,58,0.08774583963691376,False
+654,Developmental disorders,12-17,181-365,722,35,0.04847645429362881,False
+654,Developmental disorders,12-17,>365,2903,46,0.01584567688598002,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,<1,0-30,1461,692,0.4736481861738535,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,<1,31-90,265,9,0.033962264150943396,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,<1,91-180,177,5,0.02824858757062147,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,<1,181-365,86,0,0.0,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,<1,>365,0,0,,True
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,1-5,0-30,16133,10157,0.6295791235356102,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,1-5,31-90,1721,119,0.06914584543869844,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,1-5,91-180,2175,43,0.019770114942528734,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,1-5,181-365,3667,33,0.008999181892555223,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,1-5,>365,8662,30,0.0034634033710459478,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,6-11,0-30,5805,3594,0.6191214470284238,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,6-11,31-90,1101,60,0.05449591280653951,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,6-11,91-180,1276,23,0.018025078369905956,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,6-11,181-365,2197,23,0.010468821119708694,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,6-11,>365,13126,54,0.004113972268779522,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,12-17,0-30,746,422,0.5656836461126006,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,12-17,31-90,231,11,0.047619047619047616,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,12-17,91-180,306,10,0.032679738562091505,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,12-17,181-365,470,4,0.00851063829787234,False
+254,Rehabilitation care; fitting of prostheses; and adjustment of devices,12-17,>365,3934,5,0.0012709710218607015,False
+95,Other nervous system disorders,<1,0-30,3361,694,0.20648616483189527,False
+95,Other nervous system disorders,<1,31-90,1838,178,0.09684439608269858,False
+95,Other nervous system disorders,<1,91-180,1174,67,0.05706984667802385,False
+95,Other nervous system disorders,<1,181-365,846,16,0.018912529550827423,False
+95,Other nervous system disorders,<1,>365,0,0,,True
+95,Other nervous system disorders,1-5,0-30,18092,5008,0.276807428697767,False
+95,Other nervous system disorders,1-5,31-90,7605,601,0.07902695595003287,False
+95,Other nervous system disorders,1-5,91-180,6183,302,0.048843603428756266,False
+95,Other nervous system disorders,1-5,181-365,6787,175,0.025784588183291587,False
+95,Other nervous system disorders,1-5,>365,11238,187,0.01663997152518242,False
+95,Other nervous system disorders,6-11,0-30,10377,4115,0.3965500626385275,False
+95,Other nervous system disorders,6-11,31-90,3503,389,0.11104767342278048,False
+95,Other nervous system disorders,6-11,91-180,3072,215,0.06998697916666667,False
+95,Other nervous system disorders,6-11,181-365,3625,114,0.03144827586206896,False
+95,Other nervous system disorders,6-11,>365,10127,235,0.023205292781672757,False
+95,Other nervous system disorders,12-17,0-30,3929,1588,0.4041740900992619,False
+95,Other nervous system disorders,12-17,31-90,1260,150,0.11904761904761904,False
+95,Other nervous system disorders,12-17,91-180,1013,87,0.08588351431391905,False
+95,Other nervous system disorders,12-17,181-365,1375,52,0.03781818181818182,False
+95,Other nervous system disorders,12-17,>365,4300,95,0.022093023255813953,False
+259,Residual codes; unclassified,<1,0-30,4442,742,0.1670418730301666,False
+259,Residual codes; unclassified,<1,31-90,2343,254,0.10840802390098164,False
+259,Residual codes; unclassified,<1,91-180,1652,116,0.07021791767554479,False
+259,Residual codes; unclassified,<1,181-365,1019,40,0.03925417075564279,False
+259,Residual codes; unclassified,<1,>365,0,0,,True
+259,Residual codes; unclassified,1-5,0-30,18198,3024,0.1661721068249258,False
+259,Residual codes; unclassified,1-5,31-90,11869,965,0.08130423793074396,False
+259,Residual codes; unclassified,1-5,91-180,9235,604,0.06540335679480239,False
+259,Residual codes; unclassified,1-5,181-365,9035,513,0.05677919203099059,False
+259,Residual codes; unclassified,1-5,>365,11750,657,0.055914893617021275,False
+259,Residual codes; unclassified,6-11,0-30,11902,2624,0.2204671483784238,False
+259,Residual codes; unclassified,6-11,31-90,6379,682,0.10691330929612793,False
+259,Residual codes; unclassified,6-11,91-180,4852,416,0.08573784006595218,False
+259,Residual codes; unclassified,6-11,181-365,5573,371,0.06657096716310784,False
+259,Residual codes; unclassified,6-11,>365,10591,684,0.06458313662543669,False
+259,Residual codes; unclassified,12-17,0-30,5590,1277,0.22844364937388192,False
+259,Residual codes; unclassified,12-17,31-90,2544,316,0.12421383647798742,False
+259,Residual codes; unclassified,12-17,91-180,1746,169,0.09679266895761741,False
+259,Residual codes; unclassified,12-17,181-365,1828,141,0.07713347921225383,False
+259,Residual codes; unclassified,12-17,>365,4523,287,0.06345346009285872,False
+155,Other gastrointestinal disorders,<1,0-30,5971,1588,0.2659521018254899,False
+155,Other gastrointestinal disorders,<1,31-90,2148,275,0.12802607076350092,False
+155,Other gastrointestinal disorders,<1,91-180,1151,101,0.08774978279756733,False
+155,Other gastrointestinal disorders,<1,181-365,614,47,0.07654723127035831,False
+155,Other gastrointestinal disorders,<1,>365,0,0,,True
+155,Other gastrointestinal disorders,1-5,0-30,21187,4506,0.21267758531174777,False
+155,Other gastrointestinal disorders,1-5,31-90,9906,1009,0.10185746012517666,False
+155,Other gastrointestinal disorders,1-5,91-180,6884,473,0.06871005229517722,False
+155,Other gastrointestinal disorders,1-5,181-365,7140,304,0.04257703081232493,False
+155,Other gastrointestinal disorders,1-5,>365,11792,329,0.027900271370420626,False
+155,Other gastrointestinal disorders,6-11,0-30,8701,1827,0.20997586484312147,False
+155,Other gastrointestinal disorders,6-11,31-90,4600,486,0.10565217391304348,False
+155,Other gastrointestinal disorders,6-11,91-180,3568,292,0.08183856502242152,False
+155,Other gastrointestinal disorders,6-11,181-365,3570,147,0.041176470588235294,False
+155,Other gastrointestinal disorders,6-11,>365,12889,276,0.02141360850337497,False
+155,Other gastrointestinal disorders,12-17,0-30,2774,477,0.17195385724585435,False
+155,Other gastrointestinal disorders,12-17,31-90,1811,187,0.10325786858089453,False
+155,Other gastrointestinal disorders,12-17,91-180,1398,100,0.0715307582260372,False
+155,Other gastrointestinal disorders,12-17,181-365,1386,76,0.05483405483405483,False
+155,Other gastrointestinal disorders,12-17,>365,4413,96,0.021753908905506457,False
+133,Other lower respiratory disease,<1,0-30,5266,1216,0.23091530573490315,False
+133,Other lower respiratory disease,<1,31-90,2609,306,0.11728631659639709,False
+133,Other lower respiratory disease,<1,91-180,1830,164,0.08961748633879782,False
+133,Other lower respiratory disease,<1,181-365,1000,68,0.068,False
+133,Other lower respiratory disease,<1,>365,0,0,,True
+133,Other lower respiratory disease,1-5,0-30,18250,3327,0.1823013698630137,False
+133,Other lower respiratory disease,1-5,31-90,11424,1067,0.09339985994397759,False
+133,Other lower respiratory disease,1-5,91-180,9026,678,0.07511633060048747,False
+133,Other lower respiratory disease,1-5,181-365,9580,601,0.0627348643006263,False
+133,Other lower respiratory disease,1-5,>365,13586,670,0.04931547180921537,False
+133,Other lower respiratory disease,6-11,0-30,7674,1437,0.1872556684910086,False
+133,Other lower respiratory disease,6-11,31-90,4776,439,0.0919179229480737,False
+133,Other lower respiratory disease,6-11,91-180,4315,276,0.06396292004634994,False
+133,Other lower respiratory disease,6-11,181-365,5858,296,0.0505291908501195,False
+133,Other lower respiratory disease,6-11,>365,15588,686,0.04400821144470105,False
+133,Other lower respiratory disease,12-17,0-30,2703,531,0.19644839067702552,False
+133,Other lower respiratory disease,12-17,31-90,1500,115,0.07666666666666666,False
+133,Other lower respiratory disease,12-17,91-180,1444,100,0.06925207756232687,False
+133,Other lower respiratory disease,12-17,181-365,1701,86,0.05055849500293945,False
+133,Other lower respiratory disease,12-17,>365,6680,228,0.03413173652694611,False
+82,Paralysis,<1,0-30,335,106,0.3164179104477612,False
+82,Paralysis,<1,31-90,134,10,0.07462686567164178,False
+82,Paralysis,<1,91-180,46,6,0.13043478260869565,False
+82,Paralysis,<1,181-365,20,2,,True
+82,Paralysis,<1,>365,0,0,,True
+82,Paralysis,1-5,0-30,12057,6468,0.536451853694949,False
+82,Paralysis,1-5,31-90,1621,254,0.1566933991363356,False
+82,Paralysis,1-5,91-180,823,74,0.0899149453219927,False
+82,Paralysis,1-5,181-365,807,31,0.03841387856257745,False
+82,Paralysis,1-5,>365,1336,13,0.009730538922155689,False
+82,Paralysis,6-11,0-30,5467,2959,0.5412474849094567,False
+82,Paralysis,6-11,31-90,1045,199,0.19043062200956937,False
+82,Paralysis,6-11,91-180,546,67,0.1227106227106227,False
+82,Paralysis,6-11,181-365,401,31,0.0773067331670823,False
+82,Paralysis,6-11,>365,1471,15,0.010197144799456152,False
+82,Paralysis,12-17,0-30,939,463,0.49307774227902024,False
+82,Paralysis,12-17,31-90,273,54,0.1978021978021978,False
+82,Paralysis,12-17,91-180,189,14,0.07407407407407407,False
+82,Paralysis,12-17,181-365,176,14,0.07954545454545454,False
+82,Paralysis,12-17,>365,594,14,0.02356902356902357,False
+83,Epilepsy; convulsions,<1,0-30,1484,571,0.38477088948787064,False
+83,Epilepsy; convulsions,<1,31-90,385,62,0.16103896103896104,False
+83,Epilepsy; convulsions,<1,91-180,299,16,0.05351170568561873,False
+83,Epilepsy; convulsions,<1,181-365,278,4,0.014388489208633094,False
+83,Epilepsy; convulsions,<1,>365,0,0,,True
+83,Epilepsy; convulsions,1-5,0-30,11194,4099,0.36617830980882615,False
+83,Epilepsy; convulsions,1-5,31-90,3640,405,0.11126373626373626,False
+83,Epilepsy; convulsions,1-5,91-180,2143,161,0.0751283247783481,False
+83,Epilepsy; convulsions,1-5,181-365,2067,68,0.03289791969037252,False
+83,Epilepsy; convulsions,1-5,>365,4318,61,0.01412691060676239,False
+83,Epilepsy; convulsions,6-11,0-30,6162,2487,0.4036027263875365,False
+83,Epilepsy; convulsions,6-11,31-90,1747,300,0.17172295363480253,False
+83,Epilepsy; convulsions,6-11,91-180,1116,157,0.14068100358422939,False
+83,Epilepsy; convulsions,6-11,181-365,816,41,0.05024509803921569,False
+83,Epilepsy; convulsions,6-11,>365,3511,24,0.006835659356308744,False
+83,Epilepsy; convulsions,12-17,0-30,980,400,0.40816326530612246,False
+83,Epilepsy; convulsions,12-17,31-90,309,64,0.20711974110032363,False
+83,Epilepsy; convulsions,12-17,91-180,190,39,0.20526315789473684,False
+83,Epilepsy; convulsions,12-17,181-365,184,12,0.06521739130434782,False
+83,Epilepsy; convulsions,12-17,>365,1326,8,0.006033182503770739,False
+134,Other upper respiratory disease,<1,0-30,3520,788,0.22386363636363638,False
+134,Other upper respiratory disease,<1,31-90,1796,188,0.10467706013363029,False
+134,Other upper respiratory disease,<1,91-180,1428,91,0.06372549019607843,False
+134,Other upper respiratory disease,<1,181-365,788,41,0.05203045685279188,False
+134,Other upper respiratory disease,<1,>365,0,0,,True
+134,Other upper respiratory disease,1-5,0-30,13099,2283,0.17428811359645774,False
+134,Other upper respiratory disease,1-5,31-90,8303,694,0.08358424665783452,False
+134,Other upper respiratory disease,1-5,91-180,7110,419,0.05893108298171589,False
+134,Other upper respiratory disease,1-5,181-365,8231,371,0.045073502612076294,False
+134,Other upper respiratory disease,1-5,>365,13843,390,0.028173083869103516,False
+134,Other upper respiratory disease,6-11,0-30,6237,1203,0.19288119288119288,False
+134,Other upper respiratory disease,6-11,31-90,3569,342,0.0958251611095545,False
+134,Other upper respiratory disease,6-11,91-180,3366,222,0.0659536541889483,False
+134,Other upper respiratory disease,6-11,181-365,4473,216,0.0482897384305835,False
+134,Other upper respiratory disease,6-11,>365,13954,350,0.02508241364483302,False
+134,Other upper respiratory disease,12-17,0-30,1449,242,0.16701173222912352,False
+134,Other upper respiratory disease,12-17,31-90,925,70,0.07567567567567568,False
+134,Other upper respiratory disease,12-17,91-180,900,36,0.04,False
+134,Other upper respiratory disease,12-17,181-365,1243,47,0.03781174577634755,False
+134,Other upper respiratory disease,12-17,>365,6003,106,0.01765783774779277,False
+128,Asthma,<1,0-30,374,95,0.2540106951871658,False
+128,Asthma,<1,31-90,166,19,0.1144578313253012,False
+128,Asthma,<1,91-180,88,5,0.056818181818181816,False
+128,Asthma,<1,181-365,54,1,0.018518518518518517,False
+128,Asthma,<1,>365,0,0,,True
+128,Asthma,1-5,0-30,8573,2839,0.3311559547416307,False
+128,Asthma,1-5,31-90,4307,522,0.12119804968655677,False
+128,Asthma,1-5,91-180,3057,267,0.0873405299313052,False
+128,Asthma,1-5,181-365,2951,148,0.05015249068112504,False
+128,Asthma,1-5,>365,3955,92,0.023261694058154234,False
+128,Asthma,6-11,0-30,6354,2108,0.3317595215612213,False
+128,Asthma,6-11,31-90,3043,434,0.14262241209332896,False
+128,Asthma,6-11,91-180,2252,269,0.119449378330373,False
+128,Asthma,6-11,181-365,2015,173,0.0858560794044665,False
+128,Asthma,6-11,>365,7650,152,0.019869281045751634,False
+128,Asthma,12-17,0-30,1559,272,0.17447081462475947,False
+128,Asthma,12-17,31-90,923,98,0.10617551462621885,False
+128,Asthma,12-17,91-180,781,53,0.0678617157490397,False
+128,Asthma,12-17,181-365,978,44,0.044989775051124746,False
+128,Asthma,12-17,>365,2973,54,0.018163471241170535,False
+94,Other ear and sense organ disorders,<1,0-30,2540,522,0.20551181102362204,False
+94,Other ear and sense organ disorders,<1,31-90,1059,121,0.11425873465533522,False
+94,Other ear and sense organ disorders,<1,91-180,513,38,0.07407407407407407,False
+94,Other ear and sense organ disorders,<1,181-365,256,13,0.05078125,False
+94,Other ear and sense organ disorders,<1,>365,0,0,,True
+94,Other ear and sense organ disorders,1-5,0-30,13314,2961,0.222397476340694,False
+94,Other ear and sense organ disorders,1-5,31-90,7661,597,0.07792716355567159,False
+94,Other ear and sense organ disorders,1-5,91-180,6950,384,0.05525179856115108,False
+94,Other ear and sense organ disorders,1-5,181-365,7985,336,0.04207889793362555,False
+94,Other ear and sense organ disorders,1-5,>365,11508,315,0.02737226277372263,False
+94,Other ear and sense organ disorders,6-11,0-30,4509,1143,0.25349301397205587,False
+94,Other ear and sense organ disorders,6-11,31-90,2611,229,0.08770585982382229,False
+94,Other ear and sense organ disorders,6-11,91-180,2625,143,0.05447619047619048,False
+94,Other ear and sense organ disorders,6-11,181-365,4111,115,0.027973729019703235,False
+94,Other ear and sense organ disorders,6-11,>365,15168,269,0.01773470464135021,False
+94,Other ear and sense organ disorders,12-17,0-30,950,178,0.18736842105263157,False
+94,Other ear and sense organ disorders,12-17,31-90,659,62,0.09408194233687406,False
+94,Other ear and sense organ disorders,12-17,91-180,734,36,0.04904632152588556,False
+94,Other ear and sense organ disorders,12-17,181-365,890,36,0.04044943820224719,False
+94,Other ear and sense organ disorders,12-17,>365,5993,55,0.009177373602536293,False
+652,Attention-deficit conduct and disruptive behavior disorders,<1,0-30,34,4,0.11764705882352941,False
+652,Attention-deficit conduct and disruptive behavior disorders,<1,31-90,29,1,,True
+652,Attention-deficit conduct and disruptive behavior disorders,<1,91-180,45,0,0.0,False
+652,Attention-deficit conduct and disruptive behavior disorders,<1,181-365,56,0,0.0,False
+652,Attention-deficit conduct and disruptive behavior disorders,<1,>365,0,0,,True
+652,Attention-deficit conduct and disruptive behavior disorders,1-5,0-30,3513,885,0.2519214346712212,False
+652,Attention-deficit conduct and disruptive behavior disorders,1-5,31-90,2046,142,0.06940371456500488,False
+652,Attention-deficit conduct and disruptive behavior disorders,1-5,91-180,1699,63,0.03708063566804003,False
+652,Attention-deficit conduct and disruptive behavior disorders,1-5,181-365,1791,54,0.03015075376884422,False
+652,Attention-deficit conduct and disruptive behavior disorders,1-5,>365,1807,36,0.01992252351964582,False
+652,Attention-deficit conduct and disruptive behavior disorders,6-11,0-30,8990,3881,0.4317018909899889,False
+652,Attention-deficit conduct and disruptive behavior disorders,6-11,31-90,3086,483,0.15651328580686974,False
+652,Attention-deficit conduct and disruptive behavior disorders,6-11,91-180,1858,174,0.09364908503767493,False
+652,Attention-deficit conduct and disruptive behavior disorders,6-11,181-365,2031,115,0.05662235352043329,False
+652,Attention-deficit conduct and disruptive behavior disorders,6-11,>365,5138,133,0.025885558583106268,False
+652,Attention-deficit conduct and disruptive behavior disorders,12-17,0-30,3353,1088,0.3244855353414852,False
+652,Attention-deficit conduct and disruptive behavior disorders,12-17,31-90,1267,226,0.17837411207576953,False
+652,Attention-deficit conduct and disruptive behavior disorders,12-17,91-180,781,73,0.09346991037131883,False
+652,Attention-deficit conduct and disruptive behavior disorders,12-17,181-365,790,36,0.04556962025316456,False
+652,Attention-deficit conduct and disruptive behavior disorders,12-17,>365,1939,56,0.02888086642599278,False
+126,Other upper respiratory infections,<1,0-30,2996,451,0.15053404539385848,False
+126,Other upper respiratory infections,<1,31-90,1892,196,0.10359408033826638,False
+126,Other upper respiratory infections,<1,91-180,1193,111,0.09304274937133278,False
+126,Other upper respiratory infections,<1,181-365,712,34,0.047752808988764044,False
+126,Other upper respiratory infections,<1,>365,0,0,,True
+126,Other upper respiratory infections,1-5,0-30,11462,1377,0.12013610190193684,False
+126,Other upper respiratory infections,1-5,31-90,9702,633,0.06524427952999381,False
+126,Other upper respiratory infections,1-5,91-180,9755,567,0.05812403895438237,False
+126,Other upper respiratory infections,1-5,181-365,11412,595,0.05213810024535576,False
+126,Other upper respiratory infections,1-5,>365,15000,543,0.0362,False
+126,Other upper respiratory infections,6-11,0-30,4878,638,0.13079130791307914,False
+126,Other upper respiratory infections,6-11,31-90,3989,227,0.056906492855352216,False
+126,Other upper respiratory infections,6-11,91-180,4205,227,0.0539833531510107,False
+126,Other upper respiratory infections,6-11,181-365,5796,239,0.041235334713595584,False
+126,Other upper respiratory infections,6-11,>365,17331,492,0.028388436904967975,False
+126,Other upper respiratory infections,12-17,0-30,1245,115,0.09236947791164658,False
+126,Other upper respiratory infections,12-17,31-90,1150,55,0.04782608695652174,False
+126,Other upper respiratory infections,12-17,91-180,1217,53,0.043549712407559574,False
+126,Other upper respiratory infections,12-17,181-365,1498,53,0.035380507343124167,False
+126,Other upper respiratory infections,12-17,>365,8145,125,0.015346838551258441,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,<1,0-30,65,1,0.015384615384615385,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,<1,31-90,67,0,0.0,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,<1,91-180,79,0,0.0,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,<1,181-365,64,0,0.0,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,<1,>365,0,0,,True
+655,Disorders usually diagnosed in infancy childhood or adolescence,1-5,0-30,5246,3105,0.591879527258864,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,1-5,31-90,832,70,0.08413461538461539,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,1-5,91-180,785,21,0.0267515923566879,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,1-5,181-365,1118,13,0.011627906976744186,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,1-5,>365,2067,14,0.006773101112723754,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,6-11,0-30,4311,2193,0.5086986778009742,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,6-11,31-90,1213,185,0.15251442704039572,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,6-11,91-180,859,68,0.07916181606519208,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,6-11,181-365,966,40,0.041407867494824016,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,6-11,>365,3103,40,0.012890750886239123,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,12-17,0-30,1478,785,0.5311231393775372,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,12-17,31-90,370,67,0.1810810810810811,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,12-17,91-180,392,19,0.04846938775510204,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,12-17,181-365,483,13,0.026915113871635612,False
+655,Disorders usually diagnosed in infancy childhood or adolescence,12-17,>365,2633,32,0.012153437143942271,False
+257,Other aftercare,<1,0-30,3563,368,0.10328374964917204,False
+257,Other aftercare,<1,31-90,2413,192,0.07956900124326564,False
+257,Other aftercare,<1,91-180,1621,114,0.0703269586674892,False
+257,Other aftercare,<1,181-365,670,37,0.05522388059701493,False
+257,Other aftercare,<1,>365,0,0,,True
+257,Other aftercare,1-5,0-30,12194,1129,0.09258651795965228,False
+257,Other aftercare,1-5,31-90,10824,626,0.05783444198078344,False
+257,Other aftercare,1-5,91-180,9927,535,0.05389342198045734,False
+257,Other aftercare,1-5,181-365,11256,436,0.03873489694385217,False
+257,Other aftercare,1-5,>365,12721,350,0.027513560254696957,False
+257,Other aftercare,6-11,0-30,6562,655,0.0998171289241085,False
+257,Other aftercare,6-11,31-90,5522,381,0.06899674031148134,False
+257,Other aftercare,6-11,91-180,5496,295,0.05367540029112081,False
+257,Other aftercare,6-11,181-365,6650,297,0.04466165413533835,False
+257,Other aftercare,6-11,>365,13643,383,0.02807300447115737,False
+257,Other aftercare,12-17,0-30,2479,340,0.1371520774505849,False
+257,Other aftercare,12-17,31-90,1729,146,0.08444187391555813,False
+257,Other aftercare,12-17,91-180,1692,86,0.0508274231678487,False
+257,Other aftercare,12-17,181-365,2277,82,0.036012296881862096,False
+257,Other aftercare,12-17,>365,6370,120,0.018838304552590265,False
+211,Other connective tissue disease,<1,0-30,1688,417,0.24703791469194314,False
+211,Other connective tissue disease,<1,31-90,730,55,0.07534246575342465,False
+211,Other connective tissue disease,<1,91-180,453,18,0.039735099337748346,False
+211,Other connective tissue disease,<1,181-365,332,7,0.02108433734939759,False
+211,Other connective tissue disease,<1,>365,0,0,,True
+211,Other connective tissue disease,1-5,0-30,7964,2117,0.26582119537920645,False
+211,Other connective tissue disease,1-5,31-90,4205,215,0.05112960760998811,False
+211,Other connective tissue disease,1-5,91-180,3966,131,0.033030761472516386,False
+211,Other connective tissue disease,1-5,181-365,5252,85,0.016184310738766184,False
+211,Other connective tissue disease,1-5,>365,9860,103,0.010446247464503042,False
+211,Other connective tissue disease,6-11,0-30,4625,1097,0.2371891891891892,False
+211,Other connective tissue disease,6-11,31-90,2664,204,0.07657657657657657,False
+211,Other connective tissue disease,6-11,91-180,2433,126,0.051787916152897656,False
+211,Other connective tissue disease,6-11,181-365,3309,76,0.022967663946811726,False
+211,Other connective tissue disease,6-11,>365,9400,142,0.015106382978723404,False
+211,Other connective tissue disease,12-17,0-30,2031,566,0.27868045297882815,False
+211,Other connective tissue disease,12-17,31-90,1168,81,0.06934931506849315,False
+211,Other connective tissue disease,12-17,91-180,1042,39,0.03742802303262956,False
+211,Other connective tissue disease,12-17,181-365,1387,35,0.025234318673395817,False
+211,Other connective tissue disease,12-17,>365,4558,65,0.014260640631856078,False
+213,Cardiac and circulatory congenital anomalies,<1,0-30,3715,1293,0.3480484522207268,False
+213,Cardiac and circulatory congenital anomalies,<1,31-90,1521,167,0.10979618671926364,False
+213,Cardiac and circulatory congenital anomalies,<1,91-180,1252,77,0.06150159744408946,False
+213,Cardiac and circulatory congenital anomalies,<1,181-365,1197,26,0.02172096908939014,False
+213,Cardiac and circulatory congenital anomalies,<1,>365,0,0,,True
+213,Cardiac and circulatory congenital anomalies,1-5,0-30,7072,1813,0.2563631221719457,False
+213,Cardiac and circulatory congenital anomalies,1-5,31-90,3777,352,0.09319565792957374,False
+213,Cardiac and circulatory congenital anomalies,1-5,91-180,3093,219,0.07080504364694472,False
+213,Cardiac and circulatory congenital anomalies,1-5,181-365,3574,137,0.038332400671516505,False
+213,Cardiac and circulatory congenital anomalies,1-5,>365,8876,90,0.010139702568724651,False
+213,Cardiac and circulatory congenital anomalies,6-11,0-30,2148,591,0.2751396648044693,False
+213,Cardiac and circulatory congenital anomalies,6-11,31-90,1260,123,0.09761904761904762,False
+213,Cardiac and circulatory congenital anomalies,6-11,91-180,1151,63,0.05473501303214596,False
+213,Cardiac and circulatory congenital anomalies,6-11,181-365,1233,92,0.0746147607461476,False
+213,Cardiac and circulatory congenital anomalies,6-11,>365,3828,59,0.01541274817136886,False
+213,Cardiac and circulatory congenital anomalies,12-17,0-30,616,203,0.32954545454545453,False
+213,Cardiac and circulatory congenital anomalies,12-17,31-90,338,34,0.10059171597633136,False
+213,Cardiac and circulatory congenital anomalies,12-17,91-180,327,25,0.0764525993883792,False
+213,Cardiac and circulatory congenital anomalies,12-17,181-365,363,22,0.06060606060606061,False
+213,Cardiac and circulatory congenital anomalies,12-17,>365,1030,23,0.02233009708737864,False
+255,Administrative/social admission,<1,0-30,3901,843,0.21609843629838502,False
+255,Administrative/social admission,<1,31-90,2392,452,0.18896321070234115,False
+255,Administrative/social admission,<1,91-180,1129,82,0.07263064658990256,False
+255,Administrative/social admission,<1,181-365,865,10,0.011560693641618497,False
+255,Administrative/social admission,<1,>365,0,0,,True
+255,Administrative/social admission,1-5,0-30,6830,621,0.09092240117130307,False
+255,Administrative/social admission,1-5,31-90,6427,332,0.05165707172864478,False
+255,Administrative/social admission,1-5,91-180,6845,298,0.043535427319211104,False
+255,Administrative/social admission,1-5,181-365,9790,414,0.04228804902962206,False
+255,Administrative/social admission,1-5,>365,16147,354,0.02192357713507153,False
+255,Administrative/social admission,6-11,0-30,4114,654,0.1589693728731162,False
+255,Administrative/social admission,6-11,31-90,2900,133,0.04586206896551724,False
+255,Administrative/social admission,6-11,91-180,3215,112,0.034836702954898914,False
+255,Administrative/social admission,6-11,181-365,4599,179,0.03892150467492933,False
+255,Administrative/social admission,6-11,>365,12259,359,0.029284607227343176,False
+255,Administrative/social admission,12-17,0-30,1827,253,0.1384783798576902,False
+255,Administrative/social admission,12-17,31-90,1295,71,0.054826254826254826,False
+255,Administrative/social admission,12-17,91-180,1248,42,0.03365384615384615,False
+255,Administrative/social admission,12-17,181-365,1440,43,0.029861111111111113,False
+255,Administrative/social admission,12-17,>365,4513,100,0.022158209616662972,False

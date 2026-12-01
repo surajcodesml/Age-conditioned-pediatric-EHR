@@ -1,0 +1,734 @@
+[
+  {
+    "id": "5c690bcc-0a3b-47a0-9427-7399981628a8",
+    "mtime": "2026-11-12 16:12:35.552603",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\ni want you to read the previous chat from ~/.gemini/antigravity-ide/brain// from november 9th regarding the dtr gen9, the first conversation started writing the code and we want to continue with the remaining tests and generating results. first summarize what was talked about, tasks a"
+  },
+  {
+    "id": "be4ce673-91e9-4020-a858-161f0f45f0ba",
+    "mtime": "2026-11-12 10:04:13.880012",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 9,
+    "first_prompt": "<USER_REQUEST>\nmy agent chat history is not getting saved. the last chat is see is from 5 days ago in agent history. however, I had more chats after that that dont show up. what is broken that I cant see the recent chats in history, are they saved? how do we fix this?\n\nwhat i feel might be the most "
+  },
+  {
+    "id": "0c4dfa89-0946-478a-94b7-068800af8cf0",
+    "mtime": "2026-11-12 09:13:30.569496",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": false,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nmy agent chat history is not getting saved. the last chat is see is from 5 days ago in agent history. however, I had more chats after that that dont show up. what is broken that I cant see the recent chats in history, are they saved? how do we fix this?\n</USER_REQUEST>\n<ADDITIONAL_MET"
+  },
+  {
+    "id": "daea182d-44fd-4d93-9836-d64d581a9b89",
+    "mtime": "2026-11-09 21:27:06.921735",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 8,
+    "first_prompt": "<USER_REQUEST>\nwe need to continue on this task, a lot of this you had already implemented and tested in an earlier chats, scripts and runs. they were implemented in the last 3 hours, some scripts are in scripts/ and some results artifacts/gen9_arch_synth. there might be others, see where we are wit"
+  },
+  {
+    "id": "65cb2407-28fb-43bb-a02b-3b20d435ba87",
+    "mtime": "2026-11-09 19:06:39.086947",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\n# Coding-Agent Brief \u2014 DTR Gen 9: Architecture Changes + Synthetic Validation Campaign\n\n## 0. Goal\n\nYou are working in the `Age-conditioned-pediatric-EHR` repository. Your job is to implement and evaluate:\n\n- **(A) a set of architecture changes** to DTR-C, and\n- **(X) a set of new syn"
+  },
+  {
+    "id": "d44c2c9f-d7c3-4671-98b5-44bba4605e32",
+    "mtime": "2026-11-09 18:06:41.519542",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nfor the baselines implemented in baselines/ \nAre those implementations correct. for example MOTOR, CEHR-BERT, and Med-BERT are pretraining methods. Are we training them from scratch or utlizing the pretrained version. \nMOTOR uses TTE and then other models also have there own caviers. "
+  },
+  {
+    "id": "7c2e444d-9620-4ecd-a6f7-6694c4372d0a",
+    "mtime": "2026-11-06 12:02:39.434659",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": false,
+    "user_prompts_count": 4,
+    "first_prompt": "<USER_REQUEST>\nwe created per stage documentation of what we did and results for all stage-1 to stage-4. can you find these .md files\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-11-06T12:02:39-05:00.\n</ADDITIONAL_METADATA>\n<USER_SETTINGS_CHANGE>\nThe user changed setting `Mo"
+  },
+  {
+    "id": "a896f087-38e3-4e1c-81d1-668d4991c06d",
+    "mtime": "2026-11-06 09:08:38.474499",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 2,
+    "first_prompt": "<USER_REQUEST>\n# Agent Task: DTR Implementation Audit, Mechanism Diagnostics, and Sequential Experimental Campaign\n\n## Objective\n\nWe have completed extensive Developmental Temporal Retrieval (DTR) experiments. Our calibrated DTR-C architecture successfully recovers known age \u00d7 temporal interactions "
+  },
+  {
+    "id": "45f2f8a8-7c9a-4e40-8302-6329350db3af",
+    "mtime": "2026-11-06 00:02:46.811809",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nI want to verify all the recent experiment since the mardown started: /home/suraj/Git/Age-conditioned-pediatric-EHR/DTR_EXPERIMENT_TRACKER.md\nAre recorded. If not add the missing architectures tried and experiments conducted. \nThen parallet to  DTR_EXPERIMENT_TRACKER.md create an outc"
+  },
+  {
+    "id": "5d61fa88-fa24-4a4f-83ad-9e5fb535e498",
+    "mtime": "2026-11-02 23:28:07.377176",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 3,
+    "first_prompt": "<USER_REQUEST>\n# Agent Task: Full MIMIC-IV \u2192 NCH Training \u2014 DTR-C\n\nImplement, validate, and **launch full-scale MIMIC-IV pretraining and NCH pediatric fine-tuning** for our best DTR-C variants.\n\nUse the existing repository, processed datasets, baseline training infrastructure, previous checkpoints, "
+  },
+  {
+    "id": "716431e2-c990-4d78-b69d-25d470dcbabe",
+    "mtime": "2026-10-29 14:02:34.576745",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 7,
+    "first_prompt": "<USER_REQUEST>\nTask: Implement and Evaluate Time-to-Event Modeling for Developmental Temporal Retrieval (DTR/M3)\nObjective\nImplement a Time-to-Event (TTE) survival prediction head on our existing Developmental Temporal Retrieval (DTR/M3) architecture and conduct a comprehensive, controlled evaluatio"
+  },
+  {
+    "id": "f96c3c6a-7326-488a-bfa2-00eddeb360ba",
+    "mtime": "2026-10-29 13:26:40.704913",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\n# Agent Task: DTR-C Mechanism Recovery and SOTA Baseline Investigation\n\nImplement and execute experiments **R00\u2013R03**, followed by a controlled comparison against **CEHR-BERT and MOTOR**, to investigate and improve DTR-C's recovery of synthetic age \u00d7 temporal interactions and its pred"
+  },
+  {
+    "id": "215f8478-99dc-4d5a-a7dd-e52cc5c5ef9e",
+    "mtime": "2026-10-26 07:25:31.342710",
+    "md_count": 1,
+    "md_files": [
+      "dtr_parameter_recovery_report.md"
+    ],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\n# DTR-C Parameter Recovery Investigation \u2014 R00 to R03\n\n## Mission\n\nImplement and execute a rigorous investigation into why our Developmental Temporal Retrieval (DTR-C) architecture systematically under-recovers the synthetic developmental coefficient \u03b2.\n\n**The objective is to pinpoint"
+  },
+  {
+    "id": "3a0fa05e-e0e0-475e-9455-7b7163d4f487",
+    "mtime": "2026-10-23 02:13:39.561347",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 6,
+    "first_prompt": "<USER_REQUEST>\nImplement and execute the next DTR-C experiment sequence: **E00 \u2192 E01/E02 \u2192 select best encoder \u2192 E04**.\n\nThe goal is to improve clinical encounter representation learning while preserving DTR-C's validated age \u00d7 temporal retrieval mechanism.\n\nRead `DTR_EXPERIMENT_TRACKER.md`, the cur"
+  },
+  {
+    "id": "1aa59d71-07b9-4cbe-a133-04f144e64029",
+    "mtime": "2026-10-23 01:15:18.631312",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 2,
+    "first_prompt": "<USER_REQUEST>\nis there a .md documenting the dtr_c model implementation? \nFind that document. Then I want you to keep a .md file that get updated with all the new changes and experiments done with the dtr variations, to keep a track of all the changes tried and what worked and what didnt.\n</USER_RE"
+  },
+  {
+    "id": "3c852d2a-7fe0-4be8-aa24-8f1de9ef85a3",
+    "mtime": "2026-10-14 22:58:07.198632",
+    "md_count": 1,
+    "md_files": [
+      "dtr_c_final_verification_and_integration_report.md"
+    ],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 9,
+    "first_prompt": "<USER_REQUEST>\n# Task: Audit, correct, and validate Developmental Temporal Retrieval (DTR)\n\nWe need to scientifically audit the DTR implementation, correct important discrepancies between our paper method and executed model, and run targeted experiments to determine whether the age\u00d7temporal mechanis"
+  },
+  {
+    "id": "ff5d1bbc-3ad9-48ca-9c16-0a2abef8a858",
+    "mtime": "2026-10-13 16:22:34.244133",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nfind me the .md documentation for the new age_termporal interaction model, if it doesnt exist let me know\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-10-13T16:22:34-04:00.\n\nThe user's current state is as follows:\nOther open documents:\n- /home/suraj/Git/Age-co"
+  },
+  {
+    "id": "af551ce5-9ef8-4a10-a485-7adb30d5675f",
+    "mtime": "2026-10-07 06:26:21.733692",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 3,
+    "first_prompt": "<USER_REQUEST>\nwe need to complete the s2 synthetic results table. the results are in /home/suraj/Git/Age-conditioned-pediatric-EHR/results/baselines/synthetic the seed 0 is in root folder with each arm and then seed_1 is in results/baselines/synthetic/seed_1 ignore seed_2. For dtr arms and ablation"
+  },
+  {
+    "id": "tempmediaStorage",
+    "mtime": "2026-10-07 05:58:46.678782",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "5a573139-4f55-4e0c-88f1-04b096df4a88",
+    "mtime": "2026-10-07 05:46:03.902192",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nWe need to create the Controlled mechanism recovery figure:\nKeep labels minimal and publication-ready.\n- No title.\n- No extra explanatory text in the plot area.\n- Legend should be minimal\n4 panel figure:\nA. Oracle S2 surface\nB. Original age-conditioned Transformer surface\nC. DTR surfa"
+  },
+  {
+    "id": "9af7766e-f6d8-408c-9274-681e7c618c4b",
+    "mtime": "2026-10-07 04:12:55.155931",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 3,
+    "first_prompt": "<USER_REQUEST>\nWe need to do an ablation on the results/baselines/nch/dtr_age_temporal_new arm. currently this arm was trained on NCH using the mimic checkpoint and also the learned beta value or you could save MIMIC learned agex temporal interaction. \nnow we need train the same arm  on NCH now call"
+  },
+  {
+    "id": "64d32033-30ee-4365-aa46-733de31e5c72",
+    "mtime": "2026-10-07 02:29:58.732206",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 2,
+    "first_prompt": "<USER_REQUEST>\nall the models and arms are trained for synthetic benchmark seed0. we want to run seed 1 and seed2  now. all the code exists, just give me a command to run the next 2 seeds for the synthetic benchmarks for all the arms. for dtr arms only run dtr_age_temporal_new and dtr_temporal_only_"
+  },
+  {
+    "id": "d4e4a158-b93d-4d82-bc99-ce9bc000bc3a",
+    "mtime": "2026-10-07 02:05:14.240099",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 4,
+    "first_prompt": "<USER_REQUEST>\nwe just implemented the dtr_strict_temporal_only version for NCH. log:results/baselines/logs/dtr_strict_temporal_20261006_225627.log\nresults: results/baselines/nch/dtr_strict_temporal_only_new\nCould we implement the same fix at the MIMIC pretraining level and prepare this strict tempo"
+  },
+  {
+    "id": "b97d1a1b-d538-40ca-8eff-2b16cc1a760b",
+    "mtime": "2026-10-06 19:28:54.016309",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 7,
+    "first_prompt": "<USER_REQUEST>\nAudit and retrain ONLY the two NCH DTR arms under `baselines/`:\ndo not accidently delete the previous runs, save new runs seperately\n- `dtr_age_temporal_new`\n- `dtr_temporal_only_new`\n\nDo not modify or inspect other baselines unless needed to understand shared infrastructure.\n\nProblem"
+  },
+  {
+    "id": "6ddc5ba2-9164-47b3-b8e2-d9fce5cc3e7a",
+    "mtime": "2026-10-06 15:23:15.396701",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 2,
+    "first_prompt": "<USER_REQUEST>\nfill this PIC table with all the models and baselines /home/suraj/Git/Age-conditioned-pediatric-EHR/results/baselines/pic\n/home/suraj/Git/Age-conditioned-pediatric-EHR/results/baselines/pic\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-10-06T15:23:15-04:00.\n\nTh"
+  },
+  {
+    "id": "48485cc2-c699-4791-a315-8439b9b6cb60",
+    "mtime": "2026-10-06 14:34:18.515767",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nfind this figure synthetic_s2_cehrbert_age_lag_heatmap.png, what code was used to create it. Then I want to recreate the figure, everything same just change the name from CHERT-BERT to DTR.\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-10-06T14:33:42-04:00.\n\nTh"
+  },
+  {
+    "id": "ff471d88-ec58-42ea-b5f9-3314a18add4c",
+    "mtime": "2026-10-06 05:51:31.979446",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nCan you give the final command to run the PIC training for all arms, i belive we had already created that command\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-10-06T05:51:31-04:00.\n\nThe user's current state is as follows:\nActive Document: /home/suraj/Git/Age-c"
+  },
+  {
+    "id": "15f211c8-87f9-4b86-9676-b2e8f1a5712c",
+    "mtime": "2026-10-06 02:48:25.212142",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nWe need to prepare the final PIC baseline/ablation training runs and, before running them, audit the existing baseline implementations for fairness/comparability.\n\nMost baseline code is under `baselines/`. TALE-EHR, MOTOR, and NEST were implemented together, while CEHR-BERT was implem"
+  },
+  {
+    "id": "c9a7ec0c-2436-49c0-8f68-aba69180dd08",
+    "mtime": "2026-10-03 03:16:08.350523",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 6,
+    "first_prompt": "<USER_REQUEST>\nin the previous chat, we had implemented MOTOR, TALE_EHR and NEST and then ran training on synthetic tests (completed), then mimic and NCH. The mimic training crashed when started for NEST. See why it crashed and correctly fix it and give command to start training from where it was le"
+  },
+  {
+    "id": "4aac8e8e-6d8a-462d-aafd-9d9d35e07e80",
+    "mtime": "2026-09-24 08:49:51.661441",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 2,
+    "first_prompt": "<USER_REQUEST>\nhi\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-09-24T08:49:51-04:00.\n\nThe user's current state is as follows:\nOther open documents:\n- /home/suraj/Git/Age-conditioned-pediatric-EHR/baselines/dtr_adapter/adapter.py (LANGUAGE_PYTHON)\n- /home/suraj/Git/Age-condit"
+  },
+  {
+    "id": "1e7a9731-a3df-4c08-b913-2a1e18aa3c17",
+    "mtime": "2026-09-23 21:44:17.609248",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 4,
+    "first_prompt": "<USER_REQUEST>\nWork in the existing `synthetic_age_temporal/` benchmark.\n\nThe final validated baseline is encounter-level **Developmental Temporal Retrieval (DTR)**:\n\n$$\nv_m=f_{\\mathrm{enc}}(C_m),\n$$\n\n$$\nu_m=q^\\top k_m,\n$$\n\n$$\n\\lambda(a_*)=\n\\operatorname{softplus}(\\theta_0+\\beta z(a_*)),\n$$\n\n$$\ng_m="
+  },
+  {
+    "id": "245fe477-a293-4e91-a6c3-54e7ec0fa14c",
+    "mtime": "2026-09-23 21:33:46.772306",
+    "md_count": 4,
+    "md_files": [
+      "report_synthea.md",
+      "baseline_suite_plan.md",
+      "implementation_plan.md",
+      "task.md"
+    ],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 7,
+    "first_prompt": "<USER_REQUEST>\nImplement a **reproducible unified baseline suite** for the pediatric developmental-temporal EHR project.\n\nYou have access to the full repository, processed Synthea benchmark, MIMIC, NCH, PIC data, current DTR implementation, prior CEHR-BERT implementation/checkpoints, and existing ev"
+  },
+  {
+    "id": "a44cfd4a-168b-4480-9868-d60aa032b133",
+    "mtime": "2026-09-23 20:52:57.059828",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": true,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nWork in the existing `synthetic_age_temporal/` benchmark.\n\nThe final validated baseline is encounter-level **Developmental Temporal Retrieval (DTR)**:\n\n$$\nv_m=f_{\\mathrm{enc}}(C_m),\n$$\n\n$$\nu_m=q^\\top k_m,\n$$\n\n$$\n\\lambda(a_*)=\n\\operatorname{softplus}(\\theta_0+\\beta z(a_*)),\n$$\n\n$$\ng_m="
+  },
+  {
+    "id": "a93b584f-70e0-4144-9011-66cdc1ac827e",
+    "mtime": "2026-09-23 10:52:43.193103",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": false,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nthe model was trained but none of the metrics, loss, eval etc gt save. could we save the final metrics in a json\n/home/suraj/Git/Age-conditioned-pediatric-EHR/artifacts/cehrbert_pretrain\n</USER_REQUEST>\n<ADDITIONAL_METADATA>\nThe current local time is: 2026-09-23T10:52:43-04:00.\n\nThe u"
+  },
+  {
+    "id": "1140bfb7-8fad-4934-8739-167b62082447",
+    "mtime": "2026-09-23 06:30:21.468349",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": true,
+    "gen9_mention": false,
+    "user_prompts_count": 1,
+    "first_prompt": "<USER_REQUEST>\nthe command failed, help me figure out why and fix it correctly. Then also provide command to start full pretraining.\nTraceback (most recent call last):\n  File \"/home/suraj/Git/Age-conditioned-pediatric-EHR/baselines/cehrbert/test_cehrbert.py\", line 339, in <module>\n    test_tiny_mimi"
+  },
+  {
+    "id": "b61d5594-3350-4ec1-aa29-5ff875262fcc",
+    "mtime": "2026-09-23 02:30:48.765420",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": true,
+    "gen9_mention": false,
+    "user_prompts_count": 13,
+    "first_prompt": "<USER_REQUEST>\nImplement CEHR-BERT baseline: MIMIC Stage 1 \u2192 NCH Stage 2\n\nImplement a rigorous CEHR-BERT baseline for the paper. The coding environment contains the complete project, processed MIMIC data, processed NCH data, current Stage-1/Stage-2 pipelines, vocabulary mappings, patient splits, met"
+  },
+  {
+    "id": "2bcd1874-688b-49cc-9412-926da9187df1",
+    "mtime": "2026-01-28 21:18:53.315198",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "5712b50c-aca8-4f8b-9862-ed33f9facc8c",
+    "mtime": "2026-01-27 16:23:42.674175",
+    "md_count": 2,
+    "md_files": [
+      "implementation_plan.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "66c0c5d4-e492-493a-bd43-a51a8bcff812",
+    "mtime": "2026-01-26 11:21:28.507383",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "877a5a5f-01a9-44cb-9302-3f86e49c178f",
+    "mtime": "2026-01-23 20:50:23.326305",
+    "md_count": 2,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "ff117a20-8b60-4f90-afcb-6ff95557c95e",
+    "mtime": "2026-01-23 18:48:11.111274",
+    "md_count": 1,
+    "md_files": [
+      "gpu_test_results.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "709c8727-56d8-40eb-a56f-c5c32a511f0e",
+    "mtime": "2026-01-22 11:42:00.922457",
+    "md_count": 2,
+    "md_files": [
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "6446f3b7-89ac-41b6-bfa2-1b6c3d97f781",
+    "mtime": "2026-01-21 17:30:02.244187",
+    "md_count": 1,
+    "md_files": [
+      "task.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "2ac462ea-01b0-40ff-9f18-4c220c6fc535",
+    "mtime": "2026-01-16 14:25:46.538185",
+    "md_count": 1,
+    "md_files": [
+      "summary.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "16a79f49-b410-4279-996b-be262439c4d6",
+    "mtime": "2026-01-16 13:44:35.127912",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "5f57d699-f41d-4399-8d24-515e1da4ec17",
+    "mtime": "2026-01-16 13:40:11.452616",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "f37a96a9-d1f3-4ef2-945a-7f0bb62e9369",
+    "mtime": "2026-01-16 13:38:36.242316",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "fde8c869-561b-4391-9060-9834658a832e",
+    "mtime": "2026-01-16 13:28:54.584032",
+    "md_count": 2,
+    "md_files": [
+      "kernel_crash_fix.md",
+      "memory_issue_analysis.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "3f1ab82e-0375-4535-9f1e-d41491b25ab1",
+    "mtime": "2026-01-16 13:07:20.838456",
+    "md_count": 2,
+    "md_files": [
+      "implementation_plan.md",
+      "thickness_map_analysis.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "46e3f481-78e0-4374-a276-a1a6911b4ad8",
+    "mtime": "2026-01-16 10:13:24.610221",
+    "md_count": 4,
+    "md_files": [
+      "server_evaluation_setup.md",
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "8e312b3b-fa53-4798-816b-72695d29335b",
+    "mtime": "2026-01-15 20:43:14.876757",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "db415028-f240-4e41-832e-98bcc2cf3783",
+    "mtime": "2026-01-09 20:14:19.495962",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "3ac3b51b-c522-4326-8d38-aa49659903d5",
+    "mtime": "2026-01-09 15:00:37.845606",
+    "md_count": 2,
+    "md_files": [
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "173d4b51-8b51-4287-aa72-3d2492839514",
+    "mtime": "2025-12-29 10:44:50.744090",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "40198227-733f-4a32-b139-46ebd8890751",
+    "mtime": "2025-12-26 13:27:09.589627",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "6ebd6c50-682f-4506-8b03-d91244622d6d",
+    "mtime": "2025-12-26 12:03:30.155068",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "8d27d840-ce88-46e6-9157-78fbc366b387",
+    "mtime": "2025-12-23 16:32:28.219683",
+    "md_count": 1,
+    "md_files": [
+      "thickness_map_color_schemes_walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "453a3992-2fbd-4283-ae6a-94a0741e664f",
+    "mtime": "2025-12-21 17:03:59.690149",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "5893c954-6d56-4fdd-b081-b0b1f82a10ff",
+    "mtime": "2025-12-21 16:16:20.661894",
+    "md_count": 2,
+    "md_files": [
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "b5790c7d-8953-4780-b2d3-f5c6f37d3486",
+    "mtime": "2025-12-21 13:57:22.334694",
+    "md_count": 2,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "c54302b8-8913-4b3d-a60b-15bbe1baea92",
+    "mtime": "2025-12-21 13:25:49.061557",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "6c4d3905-0f6e-4436-a4ec-6a444a8b95f3",
+    "mtime": "2025-12-19 13:22:27.597122",
+    "md_count": 3,
+    "md_files": [
+      "TESTING_WORKFLOW.md",
+      "TESTING_GUIDE.md",
+      "SUMMARY.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "8666adb2-e8ae-4116-8983-173b4e4bfb3c",
+    "mtime": "2025-12-18 23:33:16.313419",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "aa55df14-6c11-44d3-95be-30ae3aea6444",
+    "mtime": "2025-12-18 17:52:30.550090",
+    "md_count": 0,
+    "md_files": [],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  },
+  {
+    "id": "00204518-294b-4682-9a7c-4c1e1e4a430a",
+    "mtime": "2025-12-17 12:48:41.244302",
+    "md_count": 3,
+    "md_files": [
+      "implementation_plan.md",
+      "task.md",
+      "walkthrough.md"
+    ],
+    "has_transcript": false,
+    "gen9_mention": false,
+    "user_prompts_count": 0,
+    "first_prompt": ""
+  }
+]

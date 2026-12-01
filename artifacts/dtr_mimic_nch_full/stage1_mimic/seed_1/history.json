@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.01571402952348905,
+    "val_bce": 0.011267575654505672,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 120.97638487815857
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.011934735068454834,
+    "val_bce": 0.010961942901536615,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 239.83154845237732
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.011757823714507466,
+    "val_bce": 0.01089882499902774,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 359.22189259529114
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.01151202464586455,
+    "val_bce": 0.010401082931227176,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 478.82642459869385
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.011112821124147184,
+    "val_bce": 0.010210909198893602,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 597.71395611763
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.010930580269795195,
+    "val_bce": 0.01011939223687801,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 716.9521923065186
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.010825070069077087,
+    "val_bce": 0.009977534011932966,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 836.7898926734924
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.010695003642989953,
+    "val_bce": 0.009938095638174908,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 955.3588125705719
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.010629041777768447,
+    "val_bce": 0.009945112698771193,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 1074.744677066803
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.010580300640315864,
+    "val_bce": 0.009888462709800754,
+    "val_micro_auroc": NaN,
+    "val_macro_auroc": NaN,
+    "val_micro_auprc": NaN,
+    "val_macro_auprc": NaN,
+    "time_s": 1193.7264885902405
+  }
+]

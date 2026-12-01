@@ -1,0 +1,12 @@
+{
+  "model": "dtr_c_age_temporal_calibrated",
+  "arm": "age_temporal_calibrated",
+  "architecture": "DTR-C (attention_pooling, NCH Stage-2 Finetuning)",
+  "encoder_type": "attention_pooling",
+  "d_model": 64,
+  "n_codes": 30635,
+  "n_targets": 30635,
+  "beta": -0.004959793295711279,
+  "theta0": 1.6157375574111938,
+  "beta_trainable": true
+}

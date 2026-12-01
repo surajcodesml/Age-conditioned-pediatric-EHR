@@ -1,0 +1,7 @@
+stage,description,all_BCE,all_micro_AUROC,all_micro_AUPRC,inter_BCE,inter_micro_AUROC,inter_micro_AUPRC
+O0_generator_oracle,True analytical generator weights + true oracle temporal gate,0.4307921230792999,0.7901268733520936,0.6183906841085688,0.2645869553089142,0.9331993106215424,0.8711995806089783
+O1_oracle_gate_fixed_signal,Oracle temporal gate + one-hot signal indicators + linear readout,0.5362858772277832,0.6583011633539735,0.46505892862282283,0.4844202697277069,0.8348759496836575,0.7225750911359287
+O2_oracle_gate_learned_encoder,Oracle temporal gate + learned encounter DeepSets MLP encoder (linear readout),0.48354631662368774,0.7255985677698156,0.5445691719764466,0.3430115580558777,0.8960825036606772,0.8239199818478647
+O3_oracle_gate_learned_relevance,Oracle temporal gate + learned encoder + learned content relevance scoring (linear readout),0.48509928584098816,0.7229059359880835,0.5433686123791127,0.3527047038078308,0.8896628727444111,0.817425631451556
+O4_oracle_gate_nonlinear_mlp,Oracle temporal gate + learned encoder + learned relevance + 2-layer GELU history MLP,0.4629814326763153,0.7482521438614578,0.5662123403735954,0.2745307385921478,0.9287837065464697,0.8640495081663576
+O5_oracle_gate_full_background,Same full architecture (oracle gate + encoder + relevance + MLP) on FULL clinical background,0.4617065191268921,0.7509516229267876,0.569727594505478,0.2780713438987732,0.9268845509757917,0.8596247834949404

@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "device": "cuda",
+  "smoke": false,
+  "timestamp": 1793983682.8219142
+}

@@ -1,0 +1,8 @@
+{
+  "model": "Temporal-only",
+  "ckpt": "/home/suraj/Git/Age-conditioned-pediatric-EHR/stage2_nch/run/nint_nch_s0/checkpoint_best_auprc.pt",
+  "lambda0": -1.07020103931427,
+  "beta": 0.0,
+  "n_windows": 28147,
+  "elapsed_s": 380.76384392700857
+}

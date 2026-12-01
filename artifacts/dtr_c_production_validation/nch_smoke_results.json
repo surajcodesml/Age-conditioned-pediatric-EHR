@@ -1,0 +1,8 @@
+{
+  "status": "SUCCESS",
+  "loss": 0.6931179761886597,
+  "adapter": "NCHDTRCAdapter",
+  "beta_trainable": true,
+  "device": "cpu",
+  "passed": true
+}

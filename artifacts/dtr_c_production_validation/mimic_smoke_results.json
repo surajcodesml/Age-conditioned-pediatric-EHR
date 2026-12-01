@@ -1,0 +1,7 @@
+{
+  "status": "SUCCESS",
+  "loss": 0.6931473016738892,
+  "adapter": "MIMICDTRCAdapter",
+  "device": "cpu",
+  "passed": true
+}

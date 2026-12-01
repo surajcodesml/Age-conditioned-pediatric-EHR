@@ -1,0 +1,41 @@
+{
+  "arm": "B",
+  "scenario": "S2",
+  "seed": 43,
+  "loss_target_mask": "interaction",
+  "arm_mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "selected_epoch": 48,
+  "checkpoint_beta_hat": -2.0484607219696045,
+  "checkpoint_theta0_hat": -0.318268358707428,
+  "checkpoint_eval": {
+    "train_bce_arm": 0.26615159194592236,
+    "train_bce_inter": 0.26615159194592236,
+    "val_bce_arm": 0.2769148210309198,
+    "val_bce_inter": 0.2769148210309198
+  },
+  "free_refit": {
+    "beta": -2.525255082318502,
+    "theta0": -0.18459464111329194,
+    "train_bce_arm": 0.22379190607243343,
+    "train_bce_inter": 0.22379190607243343,
+    "val_bce_arm": 0.33366262628159105,
+    "val_bce_inter": 0.33366262628159105,
+    "iterations_used": 2000,
+    "func_evals": 2118,
+    "stopped_on": "iteration_cap",
+    "grad_l2_norm": 0.036304240643161484,
+    "grad_linf_norm": 0.003910555083773319
+  },
+  "abs_beta_diff": 0.47679436034889733,
+  "cache_parity_max_diff": 4.968758450019095e-06,
+  "elapsed_s": 13.179725408554077
+}

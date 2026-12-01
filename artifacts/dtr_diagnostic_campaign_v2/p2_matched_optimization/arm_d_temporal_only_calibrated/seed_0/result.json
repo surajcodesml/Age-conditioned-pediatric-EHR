@@ -1,0 +1,86 @@
+{
+  "arm": "arm_d_temporal_only_calibrated",
+  "seed": 0,
+  "architecture": "DTR-C + Attention Pooling (E01)",
+  "beta_final": 0.0,
+  "theta0_final": 0.09156423062086105,
+  "test_metrics": {
+    "bce": 0.003235506307092327,
+    "micro_auroc": 0.8068134606427588,
+    "macro_auroc": 0.48435154061941416,
+    "micro_auprc": 0.0003054998536240914,
+    "macro_auprc": 0.08926465813285503,
+    "precision@5": 0.0,
+    "recall@5": 0.0,
+    "precision@20": 0.0,
+    "recall@20": 0.0,
+    "n_samples": 128
+  },
+  "train": {
+    "best_val_bce": 0.003855022368952632,
+    "best_epoch": 2,
+    "epochs_trained": 2,
+    "history": [
+      {
+        "epoch": 1,
+        "phase": "warmup",
+        "train_loss": 0.003817599033936858,
+        "beta": 0.0,
+        "theta0": 0.09056443721055984,
+        "val_bce": 0.004075463395565748,
+        "val_micro_auroc": 0.6391351161469067,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": 0.00021663552807315938,
+        "val_macro_auprc": NaN,
+        "val_precision@5": 0.0,
+        "val_recall@5": 0.0,
+        "val_macro_skipped": true,
+        "val_macro_skip_reason": "n_classes=30635>2000",
+        "time_s": 2.553734302520752
+      },
+      {
+        "epoch": 2,
+        "phase": "unfrozen",
+        "train_loss": 0.0036290695425122976,
+        "beta": 0.0,
+        "theta0": 0.09156423062086105,
+        "val_bce": 0.003855022368952632,
+        "val_micro_auroc": 0.6389572332915626,
+        "val_macro_auroc": NaN,
+        "val_micro_auprc": 0.00021611801562507768,
+        "val_macro_auprc": NaN,
+        "val_precision@5": 0.0,
+        "val_recall@5": 0.0,
+        "val_macro_skipped": true,
+        "val_macro_skip_reason": "n_classes=30635>2000",
+        "time_s": 4.944804430007935
+      }
+    ],
+    "stopped_early": false,
+    "train_time_s": 5.26737117767334,
+    "final_beta": 0.0,
+    "final_theta0": 0.09156423062086105,
+    "temporal_diagnostics": [
+      {
+        "epoch": 1,
+        "phase": "warmup",
+        "beta": 0.0,
+        "theta0": 0.09056443721055984,
+        "mean_grad_norm_beta": 0.0,
+        "mean_grad_norm_theta0": 4.8977253754856065e-05,
+        "train_loss": 0.003817599033936858,
+        "val_bce": 0.004075463395565748
+      },
+      {
+        "epoch": 2,
+        "phase": "unfrozen",
+        "beta": 0.0,
+        "theta0": 0.09156423062086105,
+        "mean_grad_norm_beta": 0.0,
+        "mean_grad_norm_theta0": 4.8306272219633684e-05,
+        "train_loss": 0.0036290695425122976,
+        "val_bce": 0.003855022368952632
+      }
+    ]
+  }
+}

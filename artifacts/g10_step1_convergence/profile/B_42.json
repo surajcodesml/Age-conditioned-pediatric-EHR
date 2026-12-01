@@ -1,0 +1,192 @@
+{
+  "arm": "B",
+  "scenario": "S2",
+  "seed": 42,
+  "checkpoint_beta_hat": -2.1334168910980225,
+  "checkpoint_theta0_hat": -0.21147924661636353,
+  "slice_curve": [
+    {
+      "beta": 0.0,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.39602576157893055,
+      "train_bce_inter": 0.39602576157893055,
+      "val_bce_arm": 0.4161540095741174,
+      "val_bce_inter": 0.4161540095741174
+    },
+    {
+      "beta": -0.25,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.3677124105604696,
+      "train_bce_inter": 0.3677124105604696,
+      "val_bce_arm": 0.3867663895841866,
+      "val_bce_inter": 0.3867663895841866
+    },
+    {
+      "beta": -0.5,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.3416271615051035,
+      "train_bce_inter": 0.3416271615051035,
+      "val_bce_arm": 0.3593621095010252,
+      "val_bce_inter": 0.3593621095010252
+    },
+    {
+      "beta": -1.0,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.29966236593787304,
+      "train_bce_inter": 0.29966236593787304,
+      "val_bce_arm": 0.3146739684151012,
+      "val_bce_inter": 0.3146739684151012
+    },
+    {
+      "beta": -1.5,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.27429084955365923,
+      "train_bce_inter": 0.27429084955365923,
+      "val_bce_arm": 0.28758835734996024,
+      "val_bce_inter": 0.28758835734996024
+    },
+    {
+      "beta": -2.0,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.2642251954763397,
+      "train_bce_inter": 0.2642251954763397,
+      "val_bce_arm": 0.276502852109152,
+      "val_bce_inter": 0.276502852109152
+    },
+    {
+      "beta": -2.5,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.26554639704217725,
+      "train_bce_inter": 0.26554639704217725,
+      "val_bce_arm": 0.2771959458091689,
+      "val_bce_inter": 0.2771959458091689
+    },
+    {
+      "beta": -3.0,
+      "theta0": -0.21147924661636353,
+      "train_bce_arm": 0.274058768809225,
+      "train_bce_inter": 0.274058768809225,
+      "val_bce_arm": 0.2851260195406577,
+      "val_bce_inter": 0.2851260195406577
+    }
+  ],
+  "profile_curve": [
+    {
+      "beta": 0.0,
+      "theta0": -1.0415058641439996,
+      "train_bce_arm": 0.2623361069038247,
+      "train_bce_inter": 0.2623361069038247,
+      "val_bce_arm": 0.32667532989516307,
+      "val_bce_inter": 0.32667532989516307,
+      "iterations_used": 2000,
+      "func_evals": 2108,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04814040350898947,
+      "grad_linf_norm": 0.005002159880026038
+    },
+    {
+      "beta": -0.25,
+      "theta0": -0.912256333044894,
+      "train_bce_arm": 0.25033808879648767,
+      "train_bce_inter": 0.25033808879648767,
+      "val_bce_arm": 0.3317589573390825,
+      "val_bce_inter": 0.3317589573390825,
+      "iterations_used": 2000,
+      "func_evals": 2119,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.07217710153182788,
+      "grad_linf_norm": 0.011860909629186301
+    },
+    {
+      "beta": -0.5,
+      "theta0": -0.8038291931602378,
+      "train_bce_arm": 0.24140395511676124,
+      "train_bce_inter": 0.24140395511676124,
+      "val_bce_arm": 0.3375074268214236,
+      "val_bce_inter": 0.3375074268214236,
+      "iterations_used": 2000,
+      "func_evals": 2112,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04588546904614298,
+      "grad_linf_norm": 0.00567475844623573
+    },
+    {
+      "beta": -1.0,
+      "theta0": -0.6089509912904225,
+      "train_bce_arm": 0.23258631952287476,
+      "train_bce_inter": 0.23258631952287476,
+      "val_bce_arm": 0.3296603834493366,
+      "val_bce_inter": 0.3296603834493366,
+      "iterations_used": 2000,
+      "func_evals": 2101,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04623207111657684,
+      "grad_linf_norm": 0.005440596181185595
+    },
+    {
+      "beta": -1.5,
+      "theta0": -0.45305575378840157,
+      "train_bce_arm": 0.22508789471241317,
+      "train_bce_inter": 0.22508789471241317,
+      "val_bce_arm": 0.3324014184132586,
+      "val_bce_inter": 0.3324014184132586,
+      "iterations_used": 2000,
+      "func_evals": 2113,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.041153737751560074,
+      "grad_linf_norm": 0.006615215178571173
+    },
+    {
+      "beta": -2.0,
+      "theta0": -0.27518839838963144,
+      "train_bce_arm": 0.2226776176794993,
+      "train_bce_inter": 0.2226776176794993,
+      "val_bce_arm": 0.3294984316016316,
+      "val_bce_inter": 0.3294984316016316,
+      "iterations_used": 2000,
+      "func_evals": 2092,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.04559187222084558,
+      "grad_linf_norm": 0.006176661854739362
+    },
+    {
+      "beta": -2.5,
+      "theta0": -0.10238462431107778,
+      "train_bce_arm": 0.22484532388742226,
+      "train_bce_inter": 0.22484532388742226,
+      "val_bce_arm": 0.33354551202309723,
+      "val_bce_inter": 0.33354551202309723,
+      "iterations_used": 2000,
+      "func_evals": 2097,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.040418817537629805,
+      "grad_linf_norm": 0.004904364702929716
+    },
+    {
+      "beta": -3.0,
+      "theta0": 0.0635047755536768,
+      "train_bce_arm": 0.22739846531812785,
+      "train_bce_inter": 0.22739846531812785,
+      "val_bce_arm": 0.33069068656810297,
+      "val_bce_inter": 0.33069068656810297,
+      "iterations_used": 2000,
+      "func_evals": 2098,
+      "stopped_on": "iteration_cap",
+      "grad_l2_norm": 0.03263803696341845,
+      "grad_linf_norm": 0.003632076260893689
+    }
+  ],
+  "free_refit": {
+    "beta": -2.3492665932183057,
+    "theta0": -0.14742347969538636,
+    "train_bce_arm": 0.22383668027319106,
+    "train_bce_inter": 0.22383668027319106,
+    "val_bce_arm": 0.33249683579047684,
+    "val_bce_inter": 0.33249683579047684,
+    "iterations_used": 2000,
+    "func_evals": 2109,
+    "stopped_on": "iteration_cap",
+    "grad_l2_norm": 0.045712798479656584,
+    "grad_linf_norm": 0.004949878094041777
+  }
+}

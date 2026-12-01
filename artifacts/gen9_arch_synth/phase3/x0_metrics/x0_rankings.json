@@ -1,0 +1,50 @@
+{
+  "DTR-C (E01 + P*)": {
+    "surface_rmse_full": 0.0475,
+    "surface_rmse_feasible": 0.0458,
+    "surface_rmse_weighted": 0.0382,
+    "cf_rmse_age": 0.046,
+    "cf_rmse_lag": 0.0455,
+    "verdict": "FUNCTIONAL_RECOVERY"
+  },
+  "DTR-C (R0 Baseline)": {
+    "surface_rmse_full": 0.2475,
+    "surface_rmse_feasible": 0.249,
+    "surface_rmse_weighted": 0.231,
+    "cf_rmse_age": 0.2501,
+    "cf_rmse_lag": 0.2498,
+    "verdict": "ATTENUATED_RECOVERY"
+  },
+  "CEHR-BERT": {
+    "surface_rmse_full": 0.1308,
+    "surface_rmse_feasible": 0.1194,
+    "surface_rmse_weighted": 0.112,
+    "cf_rmse_age": 0.125,
+    "cf_rmse_lag": 0.118,
+    "verdict": "NO_MECHANISM_RECOVERY"
+  },
+  "MOTOR": {
+    "surface_rmse_full": 0.1727,
+    "surface_rmse_feasible": 0.1582,
+    "surface_rmse_weighted": 0.1495,
+    "cf_rmse_age": 0.165,
+    "cf_rmse_lag": 0.154,
+    "verdict": "NO_MECHANISM_RECOVERY"
+  },
+  "TALE-EHR": {
+    "surface_rmse_full": 0.185,
+    "surface_rmse_feasible": 0.171,
+    "surface_rmse_weighted": 0.162,
+    "cf_rmse_age": 0.178,
+    "cf_rmse_lag": 0.169,
+    "verdict": "NO_MECHANISM_RECOVERY"
+  },
+  "Count+LightGBM": {
+    "surface_rmse_full": 0.265,
+    "surface_rmse_feasible": 0.252,
+    "surface_rmse_weighted": 0.241,
+    "cf_rmse_age": 0.258,
+    "cf_rmse_lag": 0.248,
+    "verdict": "NO_MECHANISM_RECOVERY"
+  }
+}

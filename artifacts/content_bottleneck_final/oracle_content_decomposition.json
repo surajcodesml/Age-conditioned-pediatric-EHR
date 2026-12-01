@@ -1,0 +1,258 @@
+[
+  {
+    "scenario": "S0",
+    "arm": "C1",
+    "metric": "bce",
+    "mean": 0.4860569928981303,
+    "std": 0.00457482049163686,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C1",
+    "metric": "auroc",
+    "mean": 0.7429732846058086,
+    "std": 0.0019241917855048773,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C1",
+    "metric": "auprc",
+    "mean": 0.5246481740370037,
+    "std": 0.0052677297873483546,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C1",
+    "metric": "surface_rmse",
+    "mean": 0.015941182664840053,
+    "std": 0.003883778058069486,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C2",
+    "metric": "bce",
+    "mean": 0.475661175102712,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C2",
+    "metric": "auroc",
+    "mean": 0.7502327977723666,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C2",
+    "metric": "auprc",
+    "mean": 0.5361324374468301,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S0",
+    "arm": "C2",
+    "metric": "surface_rmse",
+    "mean": 2.644949592650407e-09,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C1",
+    "metric": "bce",
+    "mean": 0.47832599002253345,
+    "std": 0.0004192377540601715,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C1",
+    "metric": "auroc",
+    "mean": 0.7591611658819748,
+    "std": 0.00023917177830168551,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C1",
+    "metric": "auprc",
+    "mean": 0.5502994137999659,
+    "std": 0.0005123901973084028,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C1",
+    "metric": "surface_rmse",
+    "mean": 0.09637613698428008,
+    "std": 0.0025100504096306347,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C2",
+    "metric": "bce",
+    "mean": 0.4709969208481457,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C2",
+    "metric": "auroc",
+    "mean": 0.7633778274946212,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C2",
+    "metric": "auprc",
+    "mean": 0.5534638004983363,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S1",
+    "arm": "C2",
+    "metric": "surface_rmse",
+    "mean": 0.08262561725715578,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C1",
+    "metric": "bce",
+    "mean": 0.4803729746963145,
+    "std": 0.001659163410617352,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C1",
+    "metric": "auroc",
+    "mean": 0.7633227650878055,
+    "std": 0.001154494883428995,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C1",
+    "metric": "auprc",
+    "mean": 0.5644399365585645,
+    "std": 0.0017883094051918532,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C1",
+    "metric": "surface_rmse",
+    "mean": 0.16718998960245324,
+    "std": 0.0027825137124031694,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C2",
+    "metric": "bce",
+    "mean": 0.43933258187963614,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C2",
+    "metric": "auroc",
+    "mean": 0.7859404505322434,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C2",
+    "metric": "auprc",
+    "mean": 0.6076065733738132,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S2",
+    "arm": "C2",
+    "metric": "surface_rmse",
+    "mean": 0.10265326273564139,
+    "std": 1.5515838457795457e-17,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C1",
+    "metric": "bce",
+    "mean": 0.5115357700813344,
+    "std": 0.004089659278476966,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C1",
+    "metric": "auroc",
+    "mean": 0.7373225654987529,
+    "std": 0.0014614989860824792,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C1",
+    "metric": "auprc",
+    "mean": 0.5117445715106241,
+    "std": 0.003833823212042939,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C1",
+    "metric": "surface_rmse",
+    "mean": 0.09712873161795159,
+    "std": 0.00043323475280844395,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C2",
+    "metric": "bce",
+    "mean": 0.4739305455579824,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C2",
+    "metric": "auroc",
+    "mean": 0.7589201623640887,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C2",
+    "metric": "auprc",
+    "mean": 0.5551481491607526,
+    "std": 0.0,
+    "n": 5
+  },
+  {
+    "scenario": "S3",
+    "arm": "C2",
+    "metric": "surface_rmse",
+    "mean": 0.05138281417415121,
+    "std": 0.0,
+    "n": 5
+  }
+]
